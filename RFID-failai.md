@@ -48,3 +48,8 @@ Kai kurie domofonai bando apsisaugoti nuo pasikartojančių raktų ir bando tai 
 
 **HID Global** yra didžiausias **RFID** įrangos gamintojas pasaulyje. Jie turi kelis patentuotus žemo ir aukšto dažnio **RFID** protokolus. Populiariausias žemo dažnio **HID** protokolas yra **26 bitų H10301** (**HID26**, dar žinomas kaip **HID PROX II**). Jame esantis unikalus kodas susideda iš 3 baitų (24 bitai), dar 2 bitai naudojami palyginimui (vientisumo patikrinimui).
 Kai kuriose **HID26** kortelėse yra užrašyti numeriai, nurodantys partijos numerį ir kortelės **ID**. Iš šių skaičių neįmanoma visiškai atpažinti 3 baitų unikalaus kodo, tik 2 baitai užrašomi ant kortelės dešimtaine forma: **Kortelės ID**.
+
+#### Indala
+
+**Indala RFID** protokolą sukūrė **Motorola**, o vėliau įsigijo **HID**. Tai labai senas protokolas, o šiuolaikiniai prieigos kontrolės gamintojai jo nenaudoja. Tačiau realiame gyvenime **Indala** yra reta.
+Kaip ir **HID26**, **Indala** kortelės unikalus kodas **I40134** susideda iš 3 baitų. Deja, **Indala** kortelių duomenų struktūra nėra vieša informacija, ir kiekvienas, kuris yra priverstas palaikyti šį protokolą, pats sugalvoja, kurią baitų tvarką pasirinkti ir kaip interpretuoti signalą žemu lygiu.
