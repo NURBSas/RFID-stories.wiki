@@ -5,10 +5,28 @@
 
 * (_Low Frequency:_ **125 kHz**) Žemo dažnio – turi ilgą skaitymo diapazoną. Nesaugu ir kvaila. Naudojamas primityviose prieigos kontrolės sistemose: domofonuose, biuro leidimuose, sporto salės abonementuose.
 * (_High Frequency:_ **13,56 MHz**) Aukšto dažnio - turi trumpesnį diapazoną nei žemo dažnio ir gali turėti sudėtingus protokolus, šifravimą, autentifikavimą, kriptografiją. Naudojamas bekontaktėse banko kortelėse, kelionės bilietuose, saugiuose leidimuose.
-* Yra daug RFID protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
+* Yra daug **RFID** protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
 
 #### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
 
  Lengviausias būdas suprasti, kokiame diapazone veikia **RFID** žyma, yra pagal antenos tipą. Žemo dažnio žymose (**125 kHz**) antena pagaminta iš labai plonos vielos, tiesiog plonesnės už plauką, ir daugybė apsisukimų. Todėl tokia antena atrodo kaip vientisas metalo gabalas. Aukšto dažnio plokštės (**13,56 MHz**) turi daug mažiau posūkių ir storesnį laidą ar pėdsakus. Taigi tarp posūkių matomi tarpai. 
-pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti galinga lempa. Jei antena turi tik kelis didelius posūkius, greičiausiai tai yra **HF** aukšto dažnio plokštė. Jei antena atrodo kaip tvirtas metalo gabalas be tarpų, tai **LF** žemo dažnio plokštė. 
+pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti galinga lempa. Jei antena turi tik kelis didelius posūkius, greičiausiai tai yra **HF** aukšto dažnio plokštė. Jei antena atrodo kaip tvirtas metalo gabalas be tarpų, tai **LF** žemo dažnio plokštė.
+ **LF** Žemo dažnio žymos dažniausiai naudojamos sistemose, kurioms nereikia ypatingo saugumo: domofono raktai, sporto salės abonementai ir kt. Dėl didesnio diapazono juos patogu naudoti kaip parkavimo bilietus: vairuotojui nereikia priglausti kortelės prie skaitytuvo, ji veikia iš toli. Tuo pačiu metu žemo dažnio žymos yra labai primityvios, jos turi mažą duomenų perdavimo spartą, todėl jos negali įgyvendinti sudėtingų dvipusių duomenų mainų, tokių kaip balanso patikrinimai ir kriptografija. Žemo dažnio žymos perduoda tik savo trumpąjį **ID** be jokių autentifikavimo priemonių.
+Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir skaitytuvo, kai reikia kriptografijos, ilgo abipusio ryšio, autentifikavimo ir pan., pavyzdžiui, banko kortelėms, patikimiems leidimams. 
+
+**LF 125 kHz** žemo dažnio žymės.
+
+1.     _Didelis diapazonas_ – šių žymų diapazonas pasiekiamas dėl žemo dažnio. Yra **EM-Marin** ir **HID** kortelių skaitytuvai, kurie veikia maždaug metro atstumu. Jie dažnai naudojami automobilių stovėjimo aikštelėse.
+2.     _Primityvus protokolas_ – dėl mažo duomenų perdavimo spartos tokios žymos gali perduoti tik savo trumpąjį **ID**. Daugeliu atvejų nenaudojama jokio autentifikavimo ir duomenų apsaugos priemonių. Kai tik kortelė patenka į skaitytuvo veikimo lauką, ji pradeda perduoti savo identifikatorių.
+3.     _Žemas saugumo lygis_ – dėl protokolo primityvumo tokias žymas lengva nukopijuoti ar nuskaityti iš savininko kišenės.
+
+
+**HF 13,56 MHz** aukšto dažnio žymės.
+
+1.     _Trumpas diapazonas_ – aukšto dažnio žymės yra specialiai sukurtos taip, kad jas būtų galima naudoti arti skaitytuvo. Tai daroma, be kita ko, siekiant apsisaugoti nuo neteisėto skaitymo. Didžiausias skaitymo diapazonas, naudojant tokias pasyvias korteles, yra apie 15 cm specialiuose tolimojo nuotolio skaitytuvuose.
+2.     _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
+3.     _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko stiprius šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
+
+
+
 
