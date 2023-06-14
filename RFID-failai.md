@@ -36,5 +36,6 @@ Populiarūs 125 kHz protokolų tipai:
 * **HID Prox II** - yra žemo dažnio protokolas iš **HID Global**. Labiau paplitusi vakaruose, bet taip pat aptinkama azijos šalyse. Sudėtingesnis algoiritmas, skaitytuvai ir kortelės yra gan brangūs.
 * **Indala** yra labai senas žemo dažnio protokolas, kurį išrado **Motorola**, bet vėliau išpirko **HID**. Beveik nebenaudojamas, bet vis tiek retkarčiais pasitaiko.
 
+Realiame gyvenime yra daug daugiau žemo dažnio protokolų, tačiau jie visi vienaip ar kitaip yra šių trijų pagrindinių protokolų variantai, kurie naudoja tą pačią moduliaciją fiziniame lygmenyje.
 
 
