@@ -9,5 +9,6 @@
 
 #### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
 
-Lengviausias būdas suprasti, kokiame diapazone veikia RFID žyma, yra pagal antenos tipą. Žemo dažnio žymose (125 kHz) antena pagaminta iš labai plonos vielos, tiesiog plonesnės už plauką, ir daugybė apsisukimų. Todėl tokia antena atrodo kaip vientisas metalo gabalas. Aukšto dažnio plokštės (13,56 MHz) turi daug mažiau posūkių ir storesnį laidą ar pėdsakus. Taigi tarp posūkių matomi tarpai. 
+ Lengviausias būdas suprasti, kokiame diapazone veikia **RFID** žyma, yra pagal antenos tipą. Žemo dažnio žymose (**125 kHz**) antena pagaminta iš labai plonos vielos, tiesiog plonesnės už plauką, ir daugybė apsisukimų. Todėl tokia antena atrodo kaip vientisas metalo gabalas. Aukšto dažnio plokštės (**13,56 MHz**) turi daug mažiau posūkių ir storesnį laidą ar pėdsakus. Taigi tarp posūkių matomi tarpai. 
+pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti galinga lempa. Jei antena turi tik kelis didelius posūkius, greičiausiai tai yra **HF** aukšto dažnio plokštė. Jei antena atrodo kaip tvirtas metalo gabalas be tarpų, tai **LF** žemo dažnio plokštė. 
 
