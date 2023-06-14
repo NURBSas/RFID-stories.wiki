@@ -71,3 +71,7 @@ Tiesą sakant, yra gan daug skaitytuvų sistemų kurie naudoja tik **UID** kad s
 
 * Žemas lygis – skaitomas **UID**, **SAK** ir **ATQA**.
 * Aukštas lygis - duomenų skaitymas kortelės atmintyje naudojant konkretų aukšto lygio protokolą. Pavyzdžiui, duomenų skaitymas **Mifare Ultralight** kortelėse.
+
+#### Mifare Ultralight
+
+**Mifare** yra bekontakčių intelektualiųjų kortelių, turinčių skirtingus aukšto lygio protokolus, šeima. **Mifare Ultralight** yra paprasčiausias kortelės tipas šeimoje. Pagrindinėje versijoje ji nenaudoja kriptografinės apsaugos ir turi tik 64 baitus vidinės atminties. Tokios žymos kartais naudojamos kaip domofono raktų pakabukai, leidimai ir kelionių kortelės. Pavyzdžiui, _Vilniečio kortelė_ iki 2023 metų buvo gaminama **Mifare** kortelės pagrindu.
