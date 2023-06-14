@@ -16,16 +16,16 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 
 **LF 125 kHz** žemo dažnio žymės.
 
-1.     _Didelis diapazonas_ – šių žymų diapazonas pasiekiamas dėl žemo dažnio. Yra **EM-Marin** ir **HID** kortelių skaitytuvai, kurie veikia maždaug metro atstumu. Jie dažnai naudojami automobilių stovėjimo aikštelėse.
-2.     _Primityvus protokolas_ – dėl mažo duomenų perdavimo spartos tokios žymos gali perduoti tik savo trumpąjį **ID**. Daugeliu atvejų nenaudojama jokio autentifikavimo ir duomenų apsaugos priemonių. Kai tik kortelė patenka į skaitytuvo veikimo lauką, ji pradeda perduoti savo identifikatorių.
-3.     _Žemas saugumo lygis_ – dėl protokolo primityvumo tokias žymas lengva nukopijuoti ar nuskaityti iš savininko kišenės.
+* _Didelis diapazonas_ – šių žymų diapazonas pasiekiamas dėl žemo dažnio. Yra **EM-Marin** ir **HID** kortelių skaitytuvai, kurie veikia maždaug metro atstumu. Jie dažnai naudojami automobilių stovėjimo aikštelėse.
+* _Primityvus protokolas_ – dėl mažo duomenų perdavimo spartos tokios žymos gali perduoti tik savo trumpąjį **ID**. Daugeliu atvejų nenaudojama jokio autentifikavimo ir duomenų apsaugos priemonių. Kai tik kortelė patenka į skaitytuvo veikimo lauką, ji pradeda perduoti savo identifikatorių.
+* _Žemas saugumo lygis_ – dėl protokolo primityvumo tokias žymas lengva nukopijuoti ar nuskaityti iš savininko kišenės.
 
 
 **HF 13,56 MHz** aukšto dažnio žymės.
 
-1.     _Trumpas diapazonas_ – aukšto dažnio žymės yra specialiai sukurtos taip, kad jas būtų galima naudoti arti skaitytuvo. Tai daroma, be kita ko, siekiant apsisaugoti nuo neteisėto skaitymo. Didžiausias skaitymo diapazonas, naudojant tokias pasyvias korteles, yra apie 15 cm specialiuose tolimojo nuotolio skaitytuvuose.
-2.     _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
-3.     _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko stiprius šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
+* _Trumpas diapazonas_ – aukšto dažnio žymės yra specialiai sukurtos taip, kad jas būtų galima naudoti arti skaitytuvo. Tai daroma, be kita ko, siekiant apsisaugoti nuo neteisėto skaitymo. Didžiausias skaitymo diapazonas, naudojant tokias pasyvias korteles, yra apie 15 cm specialiuose tolimojo nuotolio skaitytuvuose.
+* _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
+* _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko stiprius šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
 
 
 
