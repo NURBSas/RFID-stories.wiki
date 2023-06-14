@@ -29,6 +29,6 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 
 #### Panagrinėsim **LF 125 kHz** žemo dažnio protokolus
 
-Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių ID. Šie ID registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo ID visiems norintiems, kai tik jai tiekiama elektra. Dažnai kortelės ID įrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į Flipper. 
+Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių **ID**. Šie **ID** registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo **ID** visiems norintiems, kai tik jai tiekiama elektra. Dažnai kortelės **ID** įrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į Skaitytuvą. 
 
 
