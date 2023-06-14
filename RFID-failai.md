@@ -27,7 +27,7 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 * _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
 * _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko sudetingus šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
 
-#### Panagrinėsim **LF 125 kHz** žemo dažnio protokolus
+#### Panagrinėkim **LF 125 kHz** žemo dažnio protokolus
 
 Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių **ID**. Šie **ID** registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo **ID** visiems norintiems, kai tik jai generuojamas magnetinis laukas. Dažnai kortelės **ID** užrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į klonavimo įrenginį. 
 Populiarūs 125 kHz protokolų tipai:
@@ -43,3 +43,8 @@ Realiame gyvenime yra daug daugiau žemo dažnio protokolų, tačiau jie visi vi
 Labiausiai paplitęs RFID formatas yra **EM-Marin**. Tai paprastas ir neapsaugotas nuo kopijavimo protokolas, paprastai yra naudojams **EM4100** lustas. Yra ir kitų lustų, kurie veikia tuo pačiu principu, pvz: **EM4305** – skirtingai nei **EM4100**, jį galima perrašyti.
 Unikalus **EM4100** kodas susideda iš 5 baitų. Kartais tai parašyta ant **RFID** kortelės. Unikalus kodas vienu metu gali būti parašytas keliais formatais: dešimtainiu arba tekstiniu. **EM-Marin** kortelėse paprastai įrašomi ne visi 5 baitai, o tik apatiniai 3 baitai. Likę 2 baitai turės būti sutvarkyti, jei kortelės nuskaityti nepavyks.
 Kai kurie domofonai bando apsisaugoti nuo pasikartojančių raktų ir bando tai patikrinti. Domofonas prieš skaitydamas siunčia rašymo komandą, o jei įrašymas sėkmingas, tokį raktą laiko netikru.
+
+#### HID Prox
+
+**HID Global** yra didžiausias **RFID** įrangos gamintojas pasaulyje. Jie turi kelis patentuotus žemo ir aukšto dažnio **RFID** protokolus. Populiariausias žemo dažnio **HID** protokolas yra **26 bitų H10301** (**HID26**, dar žinomas kaip **HID PROX II**). Jame esantis unikalus kodas susideda iš 3 baitų (24 bitai), dar 2 bitai naudojami palyginimui (vientisumo patikrinimui).
+Kai kuriose **HID26** kortelėse yra užrašyti numeriai, nurodantys partijos numerį ir kortelės **ID**. Iš šių skaičių neįmanoma visiškai atpažinti 3 baitų unikalaus kodo, tik 2 baitai užrašomi ant kortelės dešimtaine forma: **Kortelės ID**.
