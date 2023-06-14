@@ -38,4 +38,8 @@ Populiarūs 125 kHz protokolų tipai:
 
 Realiame gyvenime yra daug daugiau žemo dažnio protokolų, tačiau jie visi vienaip ar kitaip yra šių trijų pagrindinių protokolų variantai, kurie naudoja tą pačią moduliaciją fiziniame lygmenyje.
 
+#### EM Marin
 
+Labiausiai paplitęs RFID formatas yra **EM-Marin**. Tai paprastas ir neapsaugotas nuo kopijavimo protokolas, paprastai yra naudojams **EM4100** lustas. Yra ir kitų lustų, kurie veikia tuo pačiu principu, pvz: **EM4305** – skirtingai nei **EM4100**, jį galima perrašyti.
+Unikalus **EM4100** kodas susideda iš 5 baitų. Kartais tai parašyta ant **RFID** kortelės. Unikalus kodas vienu metu gali būti parašytas keliais formatais: dešimtainiu arba tekstiniu. **EM-Marin** kortelėse paprastai įrašomi ne visi 5 baitai, o tik apatiniai 3 baitai. Likę 2 baitai turės būti sutvarkyti, jei kortelės nuskaityti nepavyks.
+Kai kurie domofonai bando apsisaugoti nuo pasikartojančių raktų ir bando tai patikrinti. Domofonas prieš skaitydamas siunčia rašymo komandą, o jei įrašymas sėkmingas, tokį raktą laiko netikru.
