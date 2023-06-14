@@ -25,10 +25,16 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 
 * _Trumpas diapazonas_ – aukšto dažnio žymės yra specialiai sukurtos taip, kad jas būtų galima naudoti arti skaitytuvo. Tai daroma, be kita ko, siekiant apsisaugoti nuo neteisėto skaitymo. Didžiausias skaitymo diapazonas, naudojant tokias pasyvias korteles, yra apie 15 cm specialiuose tolimojo nuotolio skaitytuvuose.
 * _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
-* _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko stiprius šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
+* _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko sudetingus šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
 
 #### Panagrinėsim **LF 125 kHz** žemo dažnio protokolus
 
-Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių **ID**. Šie **ID** registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo **ID** visiems norintiems, kai tik jai tiekiama elektra. Dažnai kortelės **ID** įrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į Skaitytuvą. 
+Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių **ID**. Šie **ID** registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo **ID** visiems norintiems, kai tik jai generuojamas magnetinis laukas. Dažnai kortelės **ID** užrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į klonavimo įrenginį. 
+Populiarūs 125 kHz protokolų tipai:
+
+* **EM-Marin** - **_EM4100_**, **_EM4102_**. Vienas iš populiariausių protokolų. Labai paprastai ir stabiliai veikia, galima nuskaityti iš metro atstumo.
+* **HID Prox II** - yra žemo dažnio protokolas iš **HID Global**. Labiau paplitusi vakaruose, bet taip pat aptinkama azijos šalyse. Sudėtingesnis algoiritmas, skaitytuvai ir kortelės yra gan brangūs.
+* **Indala** yra labai senas žemo dažnio protokolas, kurį išrado **Motorola**, bet vėliau išpirko **HID**. Beveik nebenaudojamas, bet vis tiek retkarčiais pasitaiko.
+
 
 
