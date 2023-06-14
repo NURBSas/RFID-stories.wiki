@@ -82,3 +82,5 @@ Tiesą sakant, yra gan daug skaitytuvų sistemų kurie naudoja tik **UID** kad s
 Banko kortelės yra visavertės lustinės kortelės su sudėtingais duomenų mainų protokolais ir palaikančios asimetrinį šifravimą. Be **UID** nuskaitymo, banko kortelė gali keistis sudėtingais duomenimis, įskaitant pilno kortelės numerio ištraukimą (16 skaitmenų kortelės priekyje), kortelės galiojimo datą, kartais savininko vardą ir pavardę ir net naujausią pirkinių istoriją.
 EMV standarto kortelės turi skirtingas aukšto lygio revizijas, todėl duomenys kuriuos galima nuskaityti iš kortelių gali skirtis. Bet pavizdžiui **CVV** (3 skaitmenys kortelės gale) niekaip negali būti nuskaityti.
 Banko kortelės yra apsaugotos nuo pakartotinių atakų, todėl negalėsite jų nukopijuoti naudodami paprastus klonavimo aparatus, o tada emuliuoti ir sumokėti už pirkinį parduotuvėje.
+
+#### ApplePay virtuali kortelė VS fizinė banko kortelė
