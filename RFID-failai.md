@@ -1,4 +1,4 @@
-#### Čia talpinama visa reikalinga info apie RFID technologijas.
+### Čia talpinama visa reikalinga info apie RFID technologijas.
 
 
 **RFID** yra bekontakčių radijo žymų technologija, naudojama domofonuose, mokėjimo kortelėse, kelionių kortelėse, biuro leidimuose, gyvūnuose, automobiliuose ir kt. Yra du pagrindiniai RFID žymų tipai, kuriuos naudojame kasdieniame gyvenime: (LF)Žemo dažnio ir (HF)Aukšto dažnio.
@@ -7,7 +7,7 @@
 * (_High Frequency:_ **13,56 MHz**) Aukšto dažnio - turi trumpesnį diapazoną nei žemo dažnio ir gali turėti sudėtingus protokolus, šifravimą, autentifikavimą, kriptografiją. Naudojamas bekontaktėse banko kortelėse, kelionės bilietuose, saugiuose leidimuose.
 * Yra daug **RFID** protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
 
-#### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
+### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
 
  Lengviausias būdas suprasti, kokiame diapazone veikia **RFID** žyma, yra pagal antenos tipą. Žemo dažnio žymose (**125 kHz**) antena pagaminta iš labai plonos vielos, tiesiog plonesnės už plauką, ir daugybė apsisukimų. Todėl tokia antena atrodo kaip vientisas metalo gabalas. Aukšto dažnio plokštės (**13,56 MHz**) turi daug mažiau posūkių ir storesnį laidą ar pėdsakus. Taigi tarp posūkių matomi tarpai. 
 pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti galinga lempa. Jei antena turi tik kelis didelius posūkius, greičiausiai tai yra **HF** aukšto dažnio plokštė. Jei antena atrodo kaip tvirtas metalo gabalas be tarpų, tai **LF** žemo dažnio plokštė.
@@ -27,7 +27,7 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 * _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
 * _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko sudetingus šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
 
-#### Panagrinėkim **LF 125 kHz** žemo dažnio protokolus
+### Panagrinėkim **LF 125 kHz** žemo dažnio protokolus
 
 Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių **ID**. Šie **ID** registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo **ID** visiems norintiems, kai tik jai generuojamas magnetinis laukas. Dažnai kortelės **ID** užrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į klonavimo įrenginį. 
 Populiarūs 125 kHz protokolų tipai:
@@ -58,4 +58,9 @@ Kaip ir **HID26**, **Indala** kortelės unikalus kodas **I40134** susideda iš 3
 
 Yra keli specialių tuščių kortelių tipai kuriuose galite įrašyti bet kurį iš trijų aukščiau aprašytų protokolų (**EM-Marin, HID Prox, Indala**). Populiariausias ruošinių tipas yra **T5577**. 
 Žemo dažnio **T5577 RFID** kortelės irgi būna įvairių tipų. Pavyzdžiui kad skaitytuvai su patikra nesuprastu ar šios kortelės yra klonai, ar ne, jos būna užmaskuotos ir apgauna tokius skaitytuvus.
+
+#### Panagrinėkime HF Aukšto dažnio protokolus **13,56 MHz**
+
+**13,56 MHz** aukšto dažnio žymas sudaro daugybė standartų ir protokolų – ir jie paprastai vadinami **NFC** technologija , o tai ne visada tiesa. Pagrindinė protokolų dalis yra paremta **ISO 14443** standartu – tai pagrindinis fizinių ir loginių sluoksnių protokolų rinkinys, kuriuo grindžiami aukšto lygio protokolai ir kuriais remiantis buvo sukurti alternatyvūs žemo lygio standartai, pavyzdžiui, **ISO 18092**. Dažniausias diegimas yra **ISO 14443-A**, jį labai dažnai naudoja kelionių kortelės, leidimai ir banko kortelės.
+Supaprastinta **NFC** architektūra atrodo taip: žemo lygio **ISO 14443** bazėje įdiegtas transportavimo protokolas, jį parenka gamintojas. Pavyzdžiui, **NXP** sukūrė savo aukšto lygio **Mifare** kortelių perdavimo protokolą, nors nuorodos lygiu **Mifare** kortelės yra pagrįstos **ISO 14443-A** standartu.
 
