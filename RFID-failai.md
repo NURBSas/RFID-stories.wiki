@@ -27,6 +27,8 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
 * _Išplėstiniai protokolai_ – duomenų perdavimo sparta iki **424 kbps** leidžia įgyvendinti sudėtingus duomenų mainų protokolus su visišku dviejų krypčių apsikeitimu: kriptografija, failų perdavimu ir pn.
 * _Aukštas saugumo lygis_ – aukšto dažnio bekontaktės kortelės nenusileidžia kontaktinėms lustinėms kortelėms. Yra kortelių, kurios palaiko stiprius šifravimo algoritmus, tokius kaip **AES**, ir įgyvendina asimetrinę viešojo rakto kriptografiją.
 
+#### Panagrinėsim **LF 125 kHz** žemo dažnio protokolus
 
+Žemo dažnio žymose saugomi trumpi kelių baitų ilgio kortelių ID. Šie ID registruojami valdiklio arba domofono duomenų bazėje. Tokiu atveju kortelė tiesiog perduoda savo ID visiems norintiems, kai tik jai tiekiama elektra. Dažnai kortelės ID įrašomas ant pačios kortelės ir gali būti nufotografuotas bei rankiniu būdu įvestas į Flipper. 
 
 
