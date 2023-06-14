@@ -69,5 +69,5 @@ Supaprastinta **NFC** architektūra atrodo taip: žemo lygio **ISO 14443** bazė
 Visos **HF** kortelės, pagrįstos **ISO 14443-A**, turi unikalų lusto identifikatorių – **UID**. Tai yra kortelės serijos numeris, panašus į tinklo plokštės **MAC** adresą. **UID** yra 4, 7 ir labai retai 10 baitų ilgio. **UID** neapsaugotas nuo skaitymo ir nėra slaptas, kartais net užrašomas ant kortelės.
 Tiesą sakant, yra gan daug skaitytuvų sistemų kurie naudoja tik **UID** kad suteiktų prieigą. Taip nutinka net ir tada, kai **RFID** žymos yra kriptografiškai apsaugotos. Ir saugumo prasme tai mažai kuo skiriasi nuo paprastų žemo dažnio **125 kHz** kortelių. Virtualiose kortelėse _(pvz., **Apple Pay**)_ tyčia naudojamas dinaminis **UID**, kad telefonų savininkai negalėtų naudoti mokėjimo programos kaip durų rakto.
 
-* Žemas lygis – pagrindinis tik skaitomas UID, SAK ir ATQA. Remdamasis šiais duomenimis, Flipper bando atspėti, kokiu aukšto lygio protokolu veikia kortelė. Šis spėjimas negali būti 100% tikslus, tai tik spėjimas.
-* Aukštas lygis - duomenų skaitymas kortelės atmintyje naudojant konkretų aukšto lygio protokolą, pavyzdžiui, duomenų skaitymas Mifare Ultralight kortelėse, Mifare Classic sektorių turinio skaitymas, PayPass / Apple Pay banko kortelės duomenų skaitymas
+* Žemas lygis – skaitomas **UID**, **SAK** ir **ATQA**.
+* Aukštas lygis - duomenų skaitymas kortelės atmintyje naudojant konkretų aukšto lygio protokolą. Pavyzdžiui, duomenų skaitymas **Mifare Ultralight** kortelėse.
