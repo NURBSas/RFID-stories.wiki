@@ -59,12 +59,12 @@ Kaip ir **HID26**, **Indala** kortelės unikalus kodas **I40134** susideda iš 3
 Yra keli specialių tuščių kortelių tipai kuriuose galite įrašyti bet kurį iš trijų aukščiau aprašytų protokolų (**EM-Marin, HID Prox, Indala**). Populiariausias ruošinių tipas yra **T5577**. 
 Žemo dažnio **T5577 RFID** kortelės irgi būna įvairių tipų. Pavyzdžiui kad skaitytuvai su patikra nesuprastu ar šios kortelės yra klonai, ar ne, jos būna užmaskuotos ir apgauna tokius skaitytuvus.
 
-#### Panagrinėkime HF Aukšto dažnio protokolus **13,56 MHz**
+### Panagrinėkime HF Aukšto dažnio protokolus **13,56 MHz**
 
 **13,56 MHz** aukšto dažnio žymas sudaro daugybė standartų ir protokolų – ir jie paprastai vadinami **NFC** technologija , o tai ne visada tiesa. Pagrindinė protokolų dalis yra paremta **ISO 14443** standartu – tai pagrindinis fizinių ir loginių sluoksnių protokolų rinkinys, kuriuo grindžiami aukšto lygio protokolai ir kuriais remiantis buvo sukurti alternatyvūs žemo lygio standartai, pavyzdžiui, **ISO 18092**. Dažniausias diegimas yra **ISO 14443-A**, jį labai dažnai naudoja kelionių kortelės, leidimai ir banko kortelės.
 Supaprastinta **NFC** architektūra atrodo taip: žemo lygio **ISO 14443** bazėje įdiegtas transportavimo protokolas, jį parenka gamintojas. Pavyzdžiui, **NXP** sukūrė savo aukšto lygio **Mifare** kortelių perdavimo protokolą, nors nuorodos lygiu **Mifare** kortelės yra pagrįstos **ISO 14443-A** standartu.
 
-### Grynas UID ISO 14443-A
+#### Grynas UID ISO 14443-A
 
 Visos **HF** kortelės, pagrįstos **ISO 14443-A**, turi unikalų lusto identifikatorių – **UID**. Tai yra kortelės serijos numeris, panašus į tinklo plokštės **MAC** adresą. **UID** yra 4, 7 ir labai retai 10 baitų ilgio. **UID** neapsaugotas nuo skaitymo ir nėra slaptas, kartais net užrašomas ant kortelės.
 Tiesą sakant, yra gan daug skaitytuvų sistemų kurie naudoja tik **UID** kad suteiktų prieigą. Taip nutinka net ir tada, kai **RFID** žymos yra kriptografiškai apsaugotos. Ir saugumo prasme tai mažai kuo skiriasi nuo paprastų žemo dažnio **125 kHz** kortelių. Virtualiose kortelėse _(pvz., **Apple Pay**)_ tyčia naudojamas dinaminis **UID**, kad telefonų savininkai negalėtų naudoti mokėjimo programos kaip durų rakto.
