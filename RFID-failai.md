@@ -40,7 +40,7 @@ Realiame gyvenime yra daug daugiau žemo dažnio protokolų, tačiau jie visi vi
 
 #### EM Marin
 
-Labiausiai paplitęs RFID formatas yra **EM-Marin**. Tai paprastas ir neapsaugotas nuo kopijavimo protokolas, paprastai yra naudojams **EM4100** lustas. Yra ir kitų lustų, kurie veikia tuo pačiu principu, pvz: **EM4305** – skirtingai nei **EM4100**, jį galima perrašyti.
+Labiausiai paplitęs **RFID** formatas yra **EM-Marin**. Tai paprastas ir neapsaugotas nuo kopijavimo protokolas, paprastai yra naudojams **EM4100** lustas. Yra ir kitų lustų, kurie veikia tuo pačiu principu, pvz: **EM4305** – skirtingai nei **EM4100**, jį galima perrašyti.
 Unikalus **EM4100** kodas susideda iš 5 baitų. Kartais tai parašyta ant **RFID** kortelės. Unikalus kodas vienu metu gali būti parašytas keliais formatais: dešimtainiu arba tekstiniu. **EM-Marin** kortelėse paprastai įrašomi ne visi 5 baitai, o tik apatiniai 3 baitai. Likę 2 baitai turės būti sutvarkyti, jei kortelės nuskaityti nepavyks.
 Kai kurie domofonai bando apsisaugoti nuo pasikartojančių raktų ir bando tai patikrinti. Domofonas prieš skaitydamas siunčia rašymo komandą, o jei įrašymas sėkmingas, tokį raktą laiko netikru.
 
@@ -53,3 +53,9 @@ Kai kuriose **HID26** kortelėse yra užrašyti numeriai, nurodantys partijos nu
 
 **Indala RFID** protokolą sukūrė **Motorola**, o vėliau įsigijo **HID**. Tai labai senas protokolas, o šiuolaikiniai prieigos kontrolės gamintojai jo nenaudoja. Tačiau realiame gyvenime **Indala** yra reta.
 Kaip ir **HID26**, **Indala** kortelės unikalus kodas **I40134** susideda iš 3 baitų. Deja, **Indala** kortelių duomenų struktūra nėra vieša informacija, ir kiekvienas, kuris yra priverstas palaikyti šį protokolą, pats sugalvoja, kurią baitų tvarką pasirinkti ir kaip interpretuoti signalą žemu lygiu.
+
+#### LF Kortelių klonavimas
+
+Yra keli specialių tuščių kortelių tipai kuriuose galite įrašyti bet kurį iš trijų aukščiau aprašytų protokolų (**EM-Marin, HID Prox, Indala**). Populiariausias ruošinių tipas yra **T5577**. 
+Žemo dažnio **T5577 RFID** kortelės irgi būna įvairių tipų. Pavyzdžiui kad skaitytuvai su patikra nesuprastu ar šios kortelės yra klonai, ar ne, jos būna užmaskuotos ir apgauna tokius skaitytuvus.
+
