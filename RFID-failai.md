@@ -192,4 +192,9 @@ Atsiskaitant telefonu **POS** terminalas mato įprastą **VISA** arba **MasterCa
 #### Eksperimentas jo kąštai ir galimybės
 
 Darysime prielaidą, kad **UAB** plius einamoji sąskaita - 300 eurų. Tada **POS** terminalas sukčiui kainuos 100 eurų. Supaprastinau savo hipotetinio sukčiaus gyvenimą, sumažinau atakos kainą. Juk kuo mažesnė atakos kaina, tuo lengviau ją įgyvendinti. Taigi, aferistas gavo **POS** terminalą ir eina į sausakimšą vietą, kad pavogtų pinigus iš jų kišenės.
+
+#### Problema: operacijų be PIN kodo apribojimas
+
+Maksimalios operacijos sumos limitą nepatvirtinus **PIN** kodu galima nustatyti tiek pačiame **POS** terminale (_CVM Required Limit_), tiek banko pusėje. Ši riba šiai dienai yra 30 eurų. _**UPD** Kortelės nustatymuose gali būti nustatytas autorizavimo tipas Kortelės turėtojo tikrinimo metodai (**CVM**) – parašas ant čekio. Tokiu atveju bekontaktė operacija bus atlikta bet kokia suma be PIN kodo._
+Sakysim aferistas nusprendžia vienu metu nurašyti 29 eurus. Jei bus prašoma pakartotinai per trumpą laiką nurašyti sumą, mažesnę nei limitas, taip pat bus prašoma įvesti **PIN** kodą ir daugeliu atvejų kelis kartus iš eilės nepavyks nurašyti 29 eurų. Todėl optimaliausia strategija būtų ne daugiau kaip vienas nurašymas iš vienos kortelės. 
  
