@@ -17,7 +17,7 @@ pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti gali
  **LF** Žemo dažnio žymos dažniausiai naudojamos sistemose, kurioms nereikia ypatingo saugumo: domofono raktai, sporto salės abonementai ir kt. Dėl didesnio diapazono juos patogu naudoti kaip parkavimo bilietus: vairuotojui nereikia priglausti kortelės prie skaitytuvo, ji veikia iš toli. Tuo pačiu metu žemo dažnio žymos yra labai primityvios, jos turi mažą duomenų perdavimo spartą, todėl jos negali įgyvendinti sudėtingų dvipusių duomenų mainų, tokių kaip balanso patikrinimai ir kriptografija. Žemo dažnio žymos perduoda tik savo trumpąjį **ID** be jokių autentifikavimo priemonių.
 Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir skaitytuvo, kai reikia kriptografijos, ilgo abipusio ryšio, autentifikavimo ir pan., pavyzdžiui, banko kortelėms, patikimiems leidimams. 
 
-#### RFID žymų skirtumai pagal dažnį (_iliustracija, šaltinis: Tagprint.com.my_)
+#### RFID žymų skirtumai pagal dažnį (_iliustracija, šaltinis: RFpage.com_)
 
 ![RFID skirtumai](https://www.rfpage.com/wp-content/uploads/2021/09/RFID-Antennas.jpg)
 
