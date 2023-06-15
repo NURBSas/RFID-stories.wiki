@@ -25,7 +25,7 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
      MW: 2.4–5.8 GHz   | 1–2 m     |  Aukšta
      MW: 3.1–10 GHz    | iki-200 m |  Aukšta
 
-#### Kaip RFID kortelės veikia (_iliustracija_)
+#### Kaip veikia RFID kortelės (_iliustracija, šaltinis Youtube/RFpage.com_)
 
 ![Kaip veikia RFID](https://www.rfpage.com/wp-content/uploads/2021/09/RFID-Working.jpg)
 
