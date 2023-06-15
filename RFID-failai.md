@@ -1,5 +1,6 @@
 ### Čia talpinama visa reikalinga info apie RFID technologijas.
 
+#### Trumpas įvadas į RFID žymų pasaulį.
 
 **RFID** yra bekontakčių radijo žymų technologija, naudojama domofonuose, mokėjimo kortelėse, kelionių kortelėse, biuro leidimuose, gyvūnuose, automobiliuose ir kt. Yra du pagrindiniai RFID žymų tipai, kuriuos naudojame kasdieniame gyvenime: (LF)Žemo dažnio ir (HF)Aukšto dažnio.
 
