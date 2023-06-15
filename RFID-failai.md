@@ -206,4 +206,7 @@ Tai svarbus momentas šiame vagystės scenarijuje, nes iš tikrųjų beveik niek
 
 Perskaityti vieną konkrečią kortelę iš kelių nėra lengva užduotis fiziniu lygmeniu. Norėdami išspręsti šią problemą galime naudoti antikolizijos mechanizmą. Šis metodas leidžia pasirinkti vieną kortelę, jei atsakymas buvo gautas iš kelių kortelių vienu metu. Tai pats pirmas žingsnis užmezgant ryšį su bekontakte kortele pagal **ISO-14443A** protokolą. Šiame etape skaitytojas negali sužinoti, kuri iš pateiktų kortelių yra banko kortelė. Vienintelė galimybė – pagal **SAK** (_Select Acknowledge_) atsakymą pasirinkti vieną daugiau ar mažiau panašią į banko kortelę.
 Taigi, pavyzdžiui, Vilniaus viešajame transporte naudojama _Vilniečio kortelė_ (**Mifare** standartas) turi reikšmę **SAK=0x08** (**b00001000**), kurioje šeštas bitas lygus nuliui. Nors visos banko kortelės **SAK** atsakymuose turi šeštąjį bitą, lygų 1, o tai reiškia **ISO 14443-4** protokolo palaikymą. Todėl viskas, ką terminalas gali padaryti aptikęs kelias korteles vienu metu, tai išskirti korteles, kurios nepalaiko **ISO 14443-4**, ir pasirinkti vieną iš panašių į banko kortelę. Protokolo **ISO 14443-4** palaikymas negarantuoja kad ši kortelė bus banko kortelė, tačiau greičiausiai paprasto žmogaus piniginėje nebus kitos rūšies kortelės, palaikančios **ISO 14443-4**. 
- 
+
+![SAK kodų lentelė](http://e2e.ti.com/resized-image.ashx/__size/550x0/__key/communityserver-discussions-components-files/667/8831.SAK.png)
+_(šaltinis: e2e.ti.com)_
+
