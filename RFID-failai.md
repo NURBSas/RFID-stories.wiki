@@ -155,3 +155,15 @@ Aukščiau pateiktame paveikslėlyje parodyta klasikinė mokėjimo per **POS** t
 2. **POS terminalas** perduoda duomenis internetu priimančiam bankui;
 3. Įgyjantis bankas per tarptautinę mokėjimo sistemą (**IPS**) susisiekia su kortelę išdavusiu banku ir pasiteirauja ar kortelės turėtojas gali sumokėti už pirkinį;
 4. Išdavęs bankas patvirtina arba atmeta pirkimą, po to atspausdinamas lapelis (_antras čekis_).
+
+Yra šios schemos išimčių, pvz. operacijos neprisijungus, jas apsvarstysime toliau. Be to jei įsigyjantis bankas ir emitentas yra tas pats bankas, 2 ir 4 veiksmai atliekami tame pačiame banke.
+
+**Prekybininkas** - asmuo ar organizacija, teikiantis prekes ar teikiantis paslaugas.
+
+**Priimantis bankas** - bankas, teikiantis pardavėjui mokėjimų banko kortelėmis priėmimo paslaugas. Šiame banke, kaip taisyklė, yra pardavėjo atsiskaitomoji sąskaita, į kurią įskaitomi nuo kortelės nuskaičiuoti pinigai.
+
+**Išduodantis bankas** - kortelę išdavęs bankas. Jame yra kortelės turėtojo, iš kurio nurašomi pinigai, sąskaita.
+
+**Tarptautinė mokėjimo sistema(_IPS_)** - tarptautinė tarpininkavimo sistema tarp bankų visame pasaulyje, leidžianti bankams tarpusavyje atsiskaityti nesudarius sutarties su kiekvienu banku atskirai. Visi prie **IPS** prisijungę bankai sutinka dirbti pagal tas pačias taisykles, o tai labai supaprastina tarpusavio sąveiką. Pavyzdžiui, **Visa**, **MasterCard**, **UnionPay**, **American Express** ir t.t.
+
+**Kortelės turėtojas** – asmuo, sudaręs kortelių aptarnavimo sutartį su ją išdavusiu banku. 
