@@ -7,6 +7,10 @@
 * (_High Frequency:_ **13,56 MHz**) Aukšto dažnio - turi trumpesnį diapazoną nei žemo dažnio ir gali turėti sudėtingus protokolus, šifravimą, autentifikavimą, kriptografiją. Naudojamas bekontaktėse banko kortelėse, kelionės bilietuose, saugiuose leidimuose.
 * Yra daug **RFID** protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
 
+#### RFID žymų tipai (_iliustracija, šaltinis: Researchgate.net_)
+
+![RFID tipai](https://www.researchgate.net/publication/324696289/figure/fig2/AS:618558472085505@1524487240247/Type-of-an-RFID-tags.png)
+
 ### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
 
  Lengviausias būdas suprasti, kokiame diapazone veikia **RFID** žyma, yra pagal antenos tipą. Žemo dažnio žymose (**125 kHz**) antena pagaminta iš labai plonos vielos, tiesiog plonesnės už plauką, ir daugybė apsisukimų. Todėl tokia antena atrodo kaip vientisas metalo gabalas. Aukšto dažnio plokštės (**13,56 MHz**) turi daug mažiau posūkių ir storesnį laidą ar pėdsakus. Taigi tarp posūkių matomi tarpai. 
@@ -25,7 +29,7 @@ Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir ska
      MW: 2.4–5.8 GHz   | 1–2 m     |  Aukšta
      MW: 3.1–10 GHz    | iki-200 m |  Aukšta
 
-#### Kaip veikia RFID žymos (_iliustracija, šaltinis Youtube/RFpage.com_)
+#### Kaip veikia RFID žymos (_iliustracija, šaltinis: Youtube/RFpage.com_)
 
 ![Kaip veikia RFID](https://www.rfpage.com/wp-content/uploads/2021/09/RFID-Working.jpg)
 
