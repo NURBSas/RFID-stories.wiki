@@ -8,7 +8,6 @@
 * Yra daug **RFID** protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
 
 #### RFID žymų tipai (_iliustracija, šaltinis: Tagprint.com.my_)
-
 ![RFID tipai](http://www.tagprint.com.my/wp-content/uploads/rfid-inlay-sample-1.jpg)
 
 ### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
