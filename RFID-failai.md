@@ -125,7 +125,7 @@ Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteiki
 #### ApplePay ir GPay kortelių skirtumai (_iliustracija, šaltinis: bytebytego.com_)
 ![Apple vs GPay](https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb32cb5f4-92c6-4859-b825-92b04b6daf1e_1357x1536.jpeg)
 
-### Panagrinėsime ar galima pasisavinti svetimus pinigus iš Apple pay ir banko kortelių pinigus?
+### Panagrinėsime ar galima pasisavinti svetimus pinigus iš Apple pay ir banko kortelių?
 
 Pagrinėsime populiarius mitus susijusius su sukčiavimu bekontakčio mokėjimo sistemomis, naudojant **POS** terminalą ir **PayPass** / **PayWave** / **Google Pay** / **Apple Pay**.
 
