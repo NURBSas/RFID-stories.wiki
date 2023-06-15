@@ -181,3 +181,8 @@ Sistemos kaip **Apple Pay** veikia pagal **EMV** mokėjimo prieigos rakto specif
 ![Apple Pay EMV systema](https://miro.medium.com/v2/resize:fit:2400/format:webp/1*U5yCNkePH0kGvTjRrUu6kQ.png)
 _(šaltinis: miro.medium.com)_
 
+
+* Teikėjas (**Google**, **Apple**, **Samsung**) gauna informaciją apie kortelę;
+* Per **IPU** tiekėjas klausia, ar ši kortelė (_išduodantis bankas_) palaiko **EMV** Tokenizaciją;
+* **MPS** pusėje sugeneruojama virtuali kortelė (_token_), kuri įkeliama į saugią saugyklą telefone. Poto generuojamas privatus raktas iš virtualios kortelės.
+* Telefone pasirodo sugeneruota virtuali _tokeno_ kortelė, kurią išduodantis bankas interpretuoja kaip operacijas su fizine kortele. Jei fizinė kortelė užblokuota, blokuojamas ir tokenas.
