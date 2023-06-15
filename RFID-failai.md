@@ -193,8 +193,12 @@ Atsiskaitant telefonu **POS** terminalas mato įprastą **VISA** arba **MasterCa
 
 Darysime prielaidą, kad **UAB** plius einamoji sąskaita - 300 eurų. Tada **POS** terminalas sukčiui kainuos 100 eurų. Supaprastinau savo hipotetinio sukčiaus gyvenimą, sumažinau atakos kainą. Juk kuo mažesnė atakos kaina, tuo lengviau ją įgyvendinti. Taigi, aferistas gavo **POS** terminalą ir eina į sausakimšą vietą, kad pavogtų pinigus iš jų kišenės.
 
-#### Problema: operacijų be PIN kodo apribojimas
+#### Problema Nr.1: Operacijų be PIN kodo apribojimas
 
 Maksimalios operacijos sumos limitą nepatvirtinus **PIN** kodu galima nustatyti tiek pačiame **POS** terminale (_CVM Required Limit_), tiek banko pusėje. Ši riba šiai dienai yra 30 eurų. _**UPD** Kortelės nustatymuose gali būti nustatytas autorizavimo tipas Kortelės turėtojo tikrinimo metodai (**CVM**) – parašas ant čekio. Tokiu atveju bekontaktė operacija bus atlikta bet kokia suma be PIN kodo._
 Sakysim aferistas nusprendžia vienu metu nurašyti 29 eurus. Jei bus prašoma pakartotinai per trumpą laiką nurašyti sumą, mažesnę nei limitas, taip pat bus prašoma įvesti **PIN** kodą ir daugeliu atvejų kelis kartus iš eilės nepavyks nurašyti 29 eurų. Todėl optimaliausia strategija būtų ne daugiau kaip vienas nurašymas iš vienos kortelės. Tiesą sakant, daugybė nurašymų, kurių suma siekia 29 eurų per trumpą laiką, gali suaktyvinti kovos su sukčiavimu sistemą įsigyjančiojo banko pusėje, todėl ši strategija nėra optimali sukčiui. Taigi realiame gyvenime jam tektų rinktis įvairesnes sumas ir taip sumažinti galimas pajamas.
+
+#### Problema Nr.2: Piniginėje kelios kortelės
+
+Tai svarbus momentas šiame vagystės scenarijuje, nes iš tikrųjų beveik niekas kišenėje nesinešioja vienos kortelės. Daugeliu atvejų kortelė yra saugoma piniginėje kartu su kitomis bekontaktėmis kortelėmis, tokiomis kaip kelionės bilietai ar kitos banko kortelės. Dalis terminalų, kai skaitytuvo lauke randama daugiau nei viena kortelė su **SAK**, žyminčia protokolo palaikymą **14443-4**, indikuoja klaidą: _Pateikti vieną kortelę_. Tačiau ne visi terminalai tai daro. Pavyzdžiui, **VeriFone Sberbank POS** terminalai pasirenka atsitiktinę kortelę iš kelių. Kai kurie terminalai tiesiog ignoruoja visas korteles jei yra daugiau nei viena kortelė. Ir nerodo jokių klaidų pranešimų.
  
