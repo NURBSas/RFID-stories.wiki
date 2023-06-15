@@ -139,3 +139,11 @@ _(šaltinis: ytimg.com)_
 3. Naudojame aparatinę **NFC** sniferį (**ISO 14443A**) – naudosime **HydraNFC** įrenginį duomenims tarp **POS** terminalo ir kortelės perimti. Pasvarstykime, kokius konfidencialius duomenis galima išgauti iš perimto srauto.
 4. Analizuojame **EMV** protokolą – kokiais duomenimis keičiasi kortelė ir **POS** terminalas, naudojamas užklausos formatas, apsaugos nuo sukčiavimo ir pakartojimo atakų mechanizmai.
 5. Ištirkime operacijas be kortelės (**CNP, MO/TO**) — kokiais atvejais tikrai galima pavogti pinigus iš kortelės, turint tik bekontakčius duomenis, o kada tai neįmanoma.
+
+#### Kaip tai veikia?
+
+Pirmiausia apsvarstykime pagrindines sąvokas: bet kokie pinigų judėjimai naudojant mokėjimo korteles galimi tik per tarpininkus, prijungtus prie mokėjimo sistemos, pavyzdžiui, **VISA** ar **MasterCard**. Skirtingai nei pavedimai tarp fizinių asmenų, nurašyti pinigus iš kortelės gali tik juridinis asmuo (prekybininkas), turintis priėmimo sutartį su banku.
+
+##### Operacijų etapai atsiskaitant per POS terminalą
+
+Aukščiau pateiktame paveikslėlyje parodyta klasikinė mokėjimo per POS terminalą schema. Būtent tokia veiksmų seka atsiranda tada, kai sumokėję kasoje laukiate patvirtinimo terminale. 
