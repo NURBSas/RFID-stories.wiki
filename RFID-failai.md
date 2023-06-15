@@ -84,3 +84,14 @@ EMV standarto kortelės turi skirtingas aukšto lygio revizijas, todėl duomenys
 Banko kortelės yra apsaugotos nuo pakartotinių atakų, todėl negalėsite jų nukopijuoti naudodami paprastus klonavimo aparatus, o tada emuliuoti ir sumokėti už pirkinį parduotuvėje.
 
 #### ApplePay virtuali kortelė VS fizinė banko kortelė
+
+Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteikia mažiau informacijos ir yra saugesnė atsiskaitant neprisijungus.
+
+#### Apple Pay, Google Pay virtualios kortelės privalumai:
+
+* Neleidžia naudoti perimtų duomenų atsiskaitant internetu – įprastą kortelę galima naudoti **CNP** _(kortelės nėra)_ operacijoms, tai yra atsiskaitant internetu ar telefonu ir pan. Tokio metodo neišeina naudoti su **Apple Pay** virtualia kortele. Taip yra dėl to, kad elektroninė kortelė registruojantis išduoda naują kortelę, kurios operacijos turi turėti kriptografinį parašą. Nuskaitant **Apple Pay** pateikiamas naujos išduotos elektroninės kortelės **PAN** ir galiojimo laikas, o ne registruojama fiziniu būdu. Todėl jei atsiskaitymui internetu nurodysite perimtus virtualios kortelės duomenis, mokėjimas bus atmestas nes šioms operacijoms reikalingas specialus parašas.
+* Neatskleidžia kortelės savininko duomenų – kai kurios fizinės bekontaktės kortelės gali atskleisti kortelės turėtojo vardą ir naujausią pirkinių istoriją. Virtuali kortelė to nedaro.
+
+
+
+    „Flipper“ banko kortelių palaikymas skirtas tik norint parodyti aukšto lygio protokolų veikimą. Neplanuojame plėtoti šios funkcijos ateityje. Bekontakčių banko kortelių apsauga yra pakankamai gera, kad nesijaudintumėte, kad tokie įrenginiai kaip „Flipper“ gali būti naudojami atakuoti banko korteles. 
