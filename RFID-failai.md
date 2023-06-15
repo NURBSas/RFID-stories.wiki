@@ -125,3 +125,11 @@ Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteiki
 ![Apple vs GPay](https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb32cb5f4-92c6-4859-b825-92b04b6daf1e_1357x1536.jpeg)
 
 ### Panagrinėsime ar galima pavogti pinigus iš Apple pay ir banko kortelių pinigus?
+
+#### Aptariamos temos:
+
+1. Ar tikrai gali pavogti pinigus atsiremdamas **POS** terminalą į kišenę? — bandysime pilnai atkartoti šį sukčiavimo scenarijų nuo pradžios iki pabaigos, naudodami tikrą POS terminalą ir mokėjimo korteles realiomis sąlygomis.
+2. Kuo skiriasi fizinės ir virtualios Apple Pay kortelės? – kaip susiejama fizinė kortelė ir „Apple Pay“ prieigos raktas ir kodėl „Apple Pay“ yra daug kartų saugesnis nei įprasta kortelė.
+3. Naudojame aparatinę NFC sniferį (ISO 14443A) – naudosime HydraNFC įrenginį duomenims tarp POS terminalo ir kortelės perimti. Pasvarstykime, kokius konfidencialius duomenis galima išgauti iš perimto srauto.
+4. Analizuojame EMV protokolą – kokiais duomenimis keičiasi kortelė ir POS terminalas, naudojamas užklausos formatas, apsaugos nuo sukčiavimo ir pakartojimo atakų mechanizmai.
+5. Ištirkime operacijas be kortelės (CNP, MO/TO) — kokiais atvejais realiai (!) galima pavogti pinigus iš kortelės, turint tik bekontakčius duomenis, o kai tai neįmanoma.
