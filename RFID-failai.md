@@ -210,4 +210,8 @@ Taigi, pavyzdžiui, Vilniaus viešajame transporte naudojama _Vilniečio kortel�
 ![SAK kodų lentelė](https://e2e.ti.com/cfs-file.ashx/__key/communityserver-discussions-components-files/667/8831.SAK.png)
 _(šaltinis: e2e.ti.com)_
 
-Nepaisant to kad yra apsaugos nuo susidūrimo protokolas, jei piniginėje yra bent trys bekontaktės kortelės, ypač sunku sėkmingai nuskaityti norimą kortelę. Dauguma bandymų baigsis skaitymo klaidomis. Lauko sąlygomis tai padaryti dar sunkiau.
+Nepaisant to kad yra apsaugos protokolas nuo susidūrimų bet jei piniginėje yra bent trys bekontaktės kortelės, ypač sunku sėkmingai nuskaityti norimą kortelę. Dauguma bandymų baigsis skaitymo klaidomis. Lauko sąlygomis tai padaryti dar sunkiau.
+
+#### Operacijos neprisijungus ir internetu
+
+**EMV** specifikacijos leidžia atlikti operacijas neprisijungus. Šiuo režimu nurašymas atliekamas be internetinio banko išduodančiojo patvirtinimo. Dienos pabaigoje, kai **POS** terminale atsiranda internetas, pasirašytos operacijos siunčiamos į išduodantį banką.
