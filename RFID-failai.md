@@ -151,7 +151,7 @@ _(šaltinis: miro.medium.com)_
 
 Aukščiau pateiktame paveikslėlyje parodyta klasikinė mokėjimo per **POS** terminalą schema. Būtent tokia veiksmų seka atsiranda tada, kai sumokėję kasoje laukiate patvirtinimo terminale. 
 
-1. Pirkėjas uždeda/perbraukia/įdeda kortelę į **POS-terminalą**;
+1. Pirkėjas uždeda/perbraukia/įdeda kortelę į **POS terminalą**;
 2. **POS terminalas** perduoda duomenis internetu priimančiam bankui;
 3. Įgyjantis bankas per tarptautinę mokėjimo sistemą (**IPS**) susisiekia su kortelę išdavusiu banku ir pasiteirauja ar kortelės turėtojas gali sumokėti už pirkinį;
 4. Išdavęs bankas patvirtina arba atmeta pirkimą, po to atspausdinamas lapelis (_antras čekis_).
