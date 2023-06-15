@@ -144,6 +144,9 @@ _(šaltinis: ytimg.com)_
 
 Pirmiausia apsvarstykime pagrindines sąvokas: bet kokie pinigų judėjimai naudojant mokėjimo korteles galimi tik per tarpininkus, prijungtus prie mokėjimo sistemos, pavyzdžiui, **VISA** ar **MasterCard**. Skirtingai nei pavedimai tarp fizinių asmenų, nurašyti pinigus iš kortelės gali tik juridinis asmuo (prekybininkas), turintis priėmimo sutartį su banku.
 
+![POS pavedimu kelias](https://www.cardfellow.com/blog/wp-content/uploads/2020/04/credit-card-authorization-process.png)
+_(šaltinis: cardfellow.com)_
+
 ##### Operacijų etapai atsiskaitant per POS terminalą
 
 Aukščiau pateiktame paveikslėlyje parodyta klasikinė mokėjimo per POS terminalą schema. Būtent tokia veiksmų seka atsiranda tada, kai sumokėję kasoje laukiate patvirtinimo terminale. 
