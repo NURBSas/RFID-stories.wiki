@@ -126,6 +126,9 @@ Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteiki
 
 ### Panagrinėsime ar galima pavogti pinigus iš Apple pay ir banko kortelių pinigus?
 
+![Vagystes POS](https://i.ytimg.com/vi/mhsbS2Y2RD0/maxresdefault.jpg)
+_(šaltinis: ytimg.com)_
+
 #### Aptariamos temos:
 
 1. Ar tikrai gali pavogti pinigus atsiremdamas **POS** terminalą į kišenę? — bandysime pilnai atkartoti šį sukčiavimo scenarijų nuo pradžios iki pabaigos, naudodami tikrą POS terminalą ir mokėjimo korteles realiomis sąlygomis.
