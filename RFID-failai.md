@@ -210,3 +210,4 @@ Taigi, pavyzdžiui, Vilniaus viešajame transporte naudojama _Vilniečio kortel�
 ![SAK kodų lentelė](http://e2e.ti.com/resized-image.ashx/__size/550x0/__key/communityserver-discussions-components-files/667/8831.SAK.png)
 _(šaltinis: e2e.ti.com)_
 
+Nepaisant to kad yra apsaugos nuo susidūrimo protokolas, jei piniginėje yra bent trys bekontaktės kortelės, ypač sunku sėkmingai nuskaityti norimą kortelę. Dauguma bandymų baigsis skaitymo klaidomis. Lauko sąlygomis tai padaryti dar sunkiau.
