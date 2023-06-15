@@ -7,9 +7,9 @@
 * (_High Frequency:_ **13,56 MHz**) Aukšto dažnio - turi trumpesnį diapazoną nei žemo dažnio ir gali turėti sudėtingus protokolus, šifravimą, autentifikavimą, kriptografiją. Naudojamas bekontaktėse banko kortelėse, kelionės bilietuose, saugiuose leidimuose.
 * Yra daug **RFID** protokolų, kurie veikia kitais dažniais, pavyzdžiui, **UHF 840–960 MHz** Jie naudojami sekti krovinius, mokėti už mokamus kelius, sekti laukinius gyvūnus migracijos metu ir kt. Šios žymos gali turėti savo bateriją ir veikti nuo kelių metrų iki kelių kilometrų atstumu. Tuo pačiu metu jie yra gana reti ir beveik niekada nerandami kasdieniame gyvenime.
 
-#### RFID žymų tipai (_iliustracija, šaltinis: Researchgate.net_)
+#### RFID žymų tipai (_iliustracija, šaltinis: Tagprint.com.my_)
 
-![RFID tipai](https://www.researchgate.net/publication/324696289/figure/fig2/AS:618558472085505@1524487240247/Type-of-an-RFID-tags.png)
+![RFID tipai](http://www.tagprint.com.my/wp-content/uploads/rfid-inlay-sample-1.jpg)
 
 ### Skirtumai tarp RFID 125 kHz ir 13,56 MHz
 
