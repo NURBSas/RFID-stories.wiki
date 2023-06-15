@@ -86,6 +86,10 @@ Yra keli specialių tuščių kortelių tipai kuriuose galite įrašyti bet kur�
 **13,56 MHz** aukšto dažnio žymas sudaro daugybė standartų ir protokolų – ir jie paprastai vadinami **NFC** technologija , o tai ne visada tiesa. Pagrindinė protokolų dalis yra paremta **ISO 14443** standartu – tai pagrindinis fizinių ir loginių sluoksnių protokolų rinkinys, kuriuo grindžiami aukšto lygio protokolai ir kuriais remiantis buvo sukurti alternatyvūs žemo lygio standartai, pavyzdžiui, **ISO 18092**. Dažniausias diegimas yra **ISO 14443-A**, jį labai dažnai naudoja kelionių kortelės, leidimai ir banko kortelės.
 Supaprastinta **NFC** architektūra atrodo taip: žemo lygio **ISO 14443** bazėje įdiegtas transportavimo protokolas, jį parenka gamintojas. Pavyzdžiui, **NXP** sukūrė savo aukšto lygio **Mifare** kortelių perdavimo protokolą, nors nuorodos lygiu **Mifare** kortelės yra pagrįstos **ISO 14443-A** standartu.
 
+#### NFC architektūra plačiau (_iliustracija, šaltinis: habr.org_)
+
+![NFC architektūra](https://habrastorage.org/r/w1560/webt/t5/_9/pf/t5_9pf6yy48b9qcck2pztbfio5u.jpeg)
+
 #### Grynas UID ISO 14443-A
 
 Visos **HF** kortelės, pagrįstos **ISO 14443-A**, turi unikalų lusto identifikatorių – **UID**. Tai yra kortelės serijos numeris, panašus į tinklo plokštės **MAC** adresą. **UID** yra 4, 7 ir labai retai 10 baitų ilgio. **UID** neapsaugotas nuo skaitymo ir nėra slaptas, kartais net užrašomas ant kortelės.
