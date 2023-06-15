@@ -177,3 +177,7 @@ Yra šios schemos išimčių, pvz. operacijos neprisijungus, jas apsvarstysime t
 * **Pinigai gali būti nurašyti du kartus** - Šis mitas galioja ne tik **Google Pay** / **Apple Pay**, bet ir paprastoms banko kortelėms. Manau, kad tai atsirado dėl viešojo transporto atsiskaitymo sistemų, kuriose terminalas kaskart pateikus bilietą nurašo pinigus. Dėl netiksliai perbrauktos kortelės galimi du ar daugiau kartų lėšų nuskaičiavimai. Bet **POS** terminalų atveju ši rizika neegzistuoja, nes terminalas nustoja keistis informacija su kortele, kai tik gauna reikiamus duomenis.
 
 Sistemos kaip **Apple Pay** veikia pagal **EMV** mokėjimo prieigos rakto specifikaciją. Fizinės kortelės ir telefono susiejimo su **Apple Pay** procedūra nėra viešai aprašyta, todėl procesą analizuosime pagal žinomus duomenis.
+
+![Apple Pay EMV systema](https://miro.medium.com/v2/resize:fit:720/format:webp/1*U5yCNkePH0kGvTjRrUu6kQ.png)
+_(šaltinis: miro.medium.com)_
+
