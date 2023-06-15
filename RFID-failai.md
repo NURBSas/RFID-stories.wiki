@@ -14,6 +14,21 @@ pamatyti **RFID** kortelės viduje esančią anteną, galite ją apšviesti gali
  **LF** Žemo dažnio žymos dažniausiai naudojamos sistemose, kurioms nereikia ypatingo saugumo: domofono raktai, sporto salės abonementai ir kt. Dėl didesnio diapazono juos patogu naudoti kaip parkavimo bilietus: vairuotojui nereikia priglausti kortelės prie skaitytuvo, ji veikia iš toli. Tuo pačiu metu žemo dažnio žymos yra labai primityvios, jos turi mažą duomenų perdavimo spartą, todėl jos negali įgyvendinti sudėtingų dvipusių duomenų mainų, tokių kaip balanso patikrinimai ir kriptografija. Žemo dažnio žymos perduoda tik savo trumpąjį **ID** be jokių autentifikavimo priemonių.
 Aukšto dažnio žymos naudojamos sudėtingesnei sąveikai tarp kortelės ir skaitytuvo, kai reikia kriptografijos, ilgo abipusio ryšio, autentifikavimo ir pan., pavyzdžiui, banko kortelėms, patikimiems leidimams. 
 
+#### Dažnių diapazonas RFID kortelėse
+
+     Dažnių diapazonas | Atstumas  | Duomenų sparta
+     LF: 120–150 kHz   |   10 cm   | Žema
+     HF: 13.56 MHz     |  0.1–1 m  | Nuo žemos iki vidutinės 
+     UHF: 433 MHz      |  1–100 m  | Vidutinė
+     UHF: 865–868 MHz  |  1–12 m   | Nuo vidutinės iki aukštos
+          902–928 MHz
+     MW: 2.4–5.8 GHz   | 1–2 m     |  Aukšta
+     MW: 3.1–10 GHz    | iki-200 m |  Aukšta
+
+#### Kaip RFID kortelės veikia (_iliustracija_)
+
+![Kaip veikia RFID](https://www.rfpage.com/wp-content/uploads/2021/09/RFID-Working.jpg)
+
 **LF 125 kHz** žemo dažnio žymės.
 
 * _Didelis diapazonas_ – šių žymų diapazonas pasiekiamas dėl žemo dažnio. Yra **EM-Marin** ir **HID** kortelių skaitytuvai, kurie veikia maždaug metro atstumu. Jie dažnai naudojami automobilių stovėjimo aikštelėse.
@@ -92,6 +107,3 @@ Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteiki
 * Neleidžia naudoti perimtų duomenų atsiskaitant internetu – įprastą kortelę galima naudoti **CNP** _(kortelės nėra)_ operacijoms, tai yra atsiskaitant internetu ar telefonu ir pan. Tokio metodo neišeina naudoti su **Apple Pay** virtualia kortele. Taip yra dėl to, kad elektroninė kortelė registruojantis išduoda naują kortelę, kurios operacijos turi turėti kriptografinį parašą. Nuskaitant **Apple Pay** pateikiamas naujos išduotos elektroninės kortelės **PAN** ir galiojimo laikas, o ne registruojama fiziniu būdu. Todėl jei atsiskaitymui internetu nurodysite perimtus virtualios kortelės duomenis, mokėjimas bus atmestas nes šioms operacijoms reikalingas specialus parašas.
 * Neatskleidžia kortelės savininko duomenų – kai kurios fizinės bekontaktės kortelės gali atskleisti kortelės turėtojo vardą ir naujausią pirkinių istoriją. Virtuali kortelė to nedaro.
 
-
-
-    „Flipper“ banko kortelių palaikymas skirtas tik norint parodyti aukšto lygio protokolų veikimą. Neplanuojame plėtoti šios funkcijos ateityje. Bekontakčių banko kortelių apsauga yra pakankamai gera, kad nesijaudintumėte, kad tokie įrenginiai kaip „Flipper“ gali būti naudojami atakuoti banko korteles. 
