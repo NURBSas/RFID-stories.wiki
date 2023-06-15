@@ -186,3 +186,5 @@ _(šaltinis: miro.medium.com)_
 * Per **IPU** tiekėjas klausia, ar ši kortelė (_išduodantis bankas_) palaiko **EMV** Tokenizaciją;
 * **MPS** pusėje sugeneruojama virtuali kortelė (_token_), kuri įkeliama į saugią saugyklą telefone. Poto generuojamas privatus raktas iš virtualios kortelės.
 * Telefone pasirodo sugeneruota virtuali _tokeno_ kortelė, kurią išduodantis bankas interpretuoja kaip operacijas su fizine kortele. Jei fizinė kortelė užblokuota, blokuojamas ir tokenas.
+
+Atsiskaitant telefonu **POS** terminalas mato įprastą **VISA** arba **MasterCard** kortelę ir su ja bendrauja taip pat, kaip su fizine kortele. Virtualioje _tokeno_ kortelėje yra visi įprastos kortelės atributai: **PAN** numeris, galiojimo data ir pan. Tuo pačiu metu virtualios kortelės numeris ir galiojimo laikas skiriasi nuo susietos originalios kortelės.
