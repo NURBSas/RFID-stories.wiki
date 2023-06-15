@@ -136,7 +136,7 @@ _(šaltinis: ytimg.com)_
 
 1. Ar tikrai gali pavogti pinigus atsiremdamas **POS** terminalą į kišenę? — bandysime pilnai atkartoti šį sukčiavimo scenarijų nuo pradžios iki pabaigos, naudodami tikrą **POS** terminalą ir mokėjimo korteles realiomis sąlygomis.
 2. Kuo skiriasi fizinės ir virtualios **Apple Pay** kortelės? – kaip susiejama fizinė kortelė ir **Apple Pay** prieigos raktas ir kodėl **Apple Pay** yra daug kartų saugesnis nei įprasta kortelė.
-3. Naudojame aparatinę **NFC** sniferį (**ISO 14443A**) – naudosime **HydraNFC** įrenginį duomenims tarp **POS** terminalo ir kortelės perimti. Pasvarstykime, kokius konfidencialius duomenis galima išgauti iš perimto srauto.
+3. Naudojame aparatinę **NFC** sniferį (**ISO 14443A**) – naudosime **Proxmark3 Pro** įrenginį duomenims tarp **POS** terminalo ir kortelės perimti. Pasvarstykime, kokius konfidencialius duomenis galima išgauti iš perimto srauto.
 4. Analizuojame **EMV** protokolą – kokiais duomenimis keičiasi kortelė ir **POS** terminalas, naudojamas užklausos formatas, apsaugos nuo sukčiavimo ir pakartojimo atakų mechanizmai.
 5. Ištirkime operacijas be kortelės (**CNP, MO/TO**) — kokiais atvejais tikrai galima pavogti pinigus iš kortelės, turint tik bekontakčius duomenis, o kada tai neįmanoma.
 
