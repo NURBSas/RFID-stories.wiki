@@ -178,6 +178,6 @@ Yra šios schemos išimčių, pvz. operacijos neprisijungus, jas apsvarstysime t
 
 Sistemos kaip **Apple Pay** veikia pagal **EMV** mokėjimo prieigos rakto specifikaciją. Fizinės kortelės ir telefono susiejimo su **Apple Pay** procedūra nėra viešai aprašyta, todėl procesą analizuosime pagal žinomus duomenis.
 
-![Apple Pay EMV systema](https://miro.medium.com/v2/resize:fit:720/format:webp/1*U5yCNkePH0kGvTjRrUu6kQ.png)
+![Apple Pay EMV systema](https://miro.medium.com/v2/resize:fit:2400/format:webp/1*U5yCNkePH0kGvTjRrUu6kQ.png)
 _(šaltinis: miro.medium.com)_
 
