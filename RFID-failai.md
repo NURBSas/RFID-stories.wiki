@@ -113,6 +113,9 @@ Banko kortelės yra apsaugotos nuo pakartotinių atakų, todėl negalėsite jų 
 
 Palyginti su plastikine banko kortele, telefone esanti virtuali kortelė suteikia mažiau informacijos ir yra saugesnė atsiskaitant neprisijungus.
 
+#### ApplePay ir fizinės banko kortelės skirtumai (_iliustracija, šaltinis: habr.org_)
+![Apple vs Bank](https://habrastorage.org/r/w1560/webt/u_/2k/by/u_2kby7anzdserrxznhdsszsiy0.jpeg)
+
 #### Apple Pay, Google Pay virtualios kortelės privalumai:
 
 * Neleidžia naudoti perimtų duomenų atsiskaitant internetu – įprastą kortelę galima naudoti **CNP** _(kortelės nėra)_ operacijoms, tai yra atsiskaitant internetu ar telefonu ir pan. Tokio metodo neišeina naudoti su **Apple Pay** virtualia kortele. Taip yra dėl to, kad elektroninė kortelė registruojantis išduoda naują kortelę, kurios operacijos turi turėti kriptografinį parašą. Nuskaitant **Apple Pay** pateikiamas naujos išduotos elektroninės kortelės **PAN** ir galiojimo laikas, o ne registruojama fiziniu būdu. Todėl jei atsiskaitymui internetu nurodysite perimtus virtualios kortelės duomenis, mokėjimas bus atmestas nes šioms operacijoms reikalingas specialus parašas.
