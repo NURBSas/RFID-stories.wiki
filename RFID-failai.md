@@ -215,3 +215,14 @@ Nepaisant to kad yra apsaugos protokolas nuo susidūrimų bet jei piniginėje yr
 #### Operacijos neprisijungus ir internetu
 
 **EMV** specifikacijos leidžia atlikti operacijas neprisijungus. Šiuo režimu nurašymas atliekamas be internetinio banko išduodančiojo patvirtinimo. Dienos pabaigoje, kai **POS** terminale atsiranda internetas, pasirašytos operacijos siunčiamos į išduodantį banką.
+
+#### Pelno skaičiavimas
+
+Pagal mūsų scenarijų atakos kaina buvo 400 eurų. Tai reiškia, kad norint bent jau susigrąžinti investicijas, mūsų herojus turi atlikti bent jau kokių 20 operacijų po 20 eurų. Įsivaizduokite, kad jis buvo gana vikrus ir visą dieną lakstė po miestą, prilipęs prie visų iš eilės, todėl dienos pabaigoje buvo padaręs 30 sėkmingų nurašymų. Į įsigijimo komisinius (vidutiniškai 2%), išgryninimo komisinius (4-10%) ir kitus komisinius neatsižvelgsime.
+
+#### Ar jis gali sėkmingai atsiimti pinigus naudodamas kortelę, susietą su einamąją sąskaitą?
+
+Iš tikrųjų ne viskas taip paprasta. Pinigai į sukčiaus sąskaitą bus įskaityti tik po kelių dienų!Per šį laiką mūsų aferistas turi tikėtis, kad nė vienas iš trisdešimt aukų neužginčys sandorio, o tai labai mažai tikėtina. Todėl realiai sukčiaus sąskaita bus užblokuota dar prieš tai, kai į ją bus įskaityti pinigai. Jei asmuo pastebėjo, kad jo kortelėje buvo atliktas pirkinys, kurio jis neatliko, jis turėtų kreiptis į jį išdavusį banką ir pateikti pretenziją. Ginčintiniems sandoriams svarstymas užtrunka iki 60 dienų. Per šį laiką išduodantis bankas išsiunčia užklausą priimančiam bankui, o jei priimantis bankas patvirtina įtartinų operacijų faktą, terminalas ir terminalo savininko atsiskaitomojoje sąskaitoje esančios lėšos blokuojami.
+
+Išpuolio kaina mūsų scenarijuje yra 400 eurų. Realiai ji bus kelis kartus didesnė, tad norint pasipelnyti sukčiui prireiks kur kas daugiau pastangų. Pagal mūsų scenarijų sukčius visada nurašo 29 eurus, o tai greičiausiai suaktyvins kovos su sukčiavimu sistemą įsigyjančio banko pusėje. Realiai sukčiai turės nurašyti mažesnes sumas. Norint bent jau susigrąžinti investicijas, sukčiui reikės įforminti kelis šimtus aukų. Net jei keliolika jų susisiekia su išdavusiu banku ir užginčys operaciją, sukčiaus sąskaita greičiausiai bus užblokuota. Scenarijus, kai įsigyjantis bankas susidurs su sukčiavimu, mažai tikėtinas, nes licencija eksploatuoti **IMS** kainuoja daug daugiau nei bet koks galimas pelnas iš tokio sukčiavimo.
+Realiai sėkmingų nurašymų procentas vargu ar viršys 10% bandymų skaičiaus. Taigi, nepaisant to, kad teoriškai tokia ataka yra įmanoma, praktiškai ji pasirodo nepalanki ir itin sunkiai įgyvendinama. Galimybė gauti bent šiek tiek pelno yra tokia maža, kad dėl to visa idėja netenka prasmės. 
