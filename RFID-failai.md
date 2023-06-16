@@ -265,7 +265,7 @@ Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave E
      R>> e0 80 31 73
      T<< 05 78 80 70 02 a5 46 
 
-#### Išanalizuokime kiekvieną linijos iš perimto išmetimo eilutę atskirai.
+#### Išanalizuokime kiekvieną liniją atskirai.
 
 Keitimo pradžioje terminalas užmezga ryšį su kortele nuorodos lygiu. Tiems, kurie yra susipažinę su tinklais ir **OSI** modeliu, bus patogu galvoti apie tai kaip apie **L2** lygį, o kortelės **UID** (_unikalus identifikatorius_) - kaip pagrindinio kompiuterio **MAC** adresą.
 
