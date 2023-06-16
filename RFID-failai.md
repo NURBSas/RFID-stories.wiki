@@ -231,7 +231,7 @@ Iš tikrųjų ne viskas taip paprasta. Pinigai į sukčiaus sąskaitą bus įska
 Išpuolio kaina mūsų scenarijuje yra 400 eurų. Realiai ji bus kelis kartus didesnė, tad norint pasipelnyti sukčiui prireiks kur kas daugiau pastangų. Pagal mūsų scenarijų sukčius visada nurašo 29 eurus, o tai greičiausiai suaktyvins kovos su sukčiavimu sistemą įsigyjančio banko pusėje. Realiai sukčiai turės nurašyti mažesnes sumas. Norint bent jau susigrąžinti investicijas, sukčiui reikės apšvarinti kelis šimtus aukų. Net jei keliolika jų susisieks su išdavusiu banku ir užginčys operaciją, sukčiaus sąskaita greičiausiai bus užblokuota. Scenarijus, kad įsigyjantis bankas susitartu su sukčiumi mažai tikėtinas, nes licencija eksploatuoti **IMS** kainuoja daug daugiau nei bet koks galimas pelnas iš tokio sukčiavimo.
 Realiai sėkmingų nurašymų procentas vargu ar viršys 10%. Taigi, nepaisant to kad teoriškai tokia ataka yra įmanoma, praktiškai ji pasirodo nepalanki ir itin sunkiai įgyvendinama. Galimybė gauti bent šiek tiek pelno yra tokia maža, kad dėl to visa idėja netenka prasmės.
 
-#### Kitas vagystės scenarijus – Piktasis POS
+#### Kitas vagystės scenarijus – Piktasis POS terminalas
 
 Tarkime, mūsų aferistas dirba prie kasos parduotuvėje arba kurjeris su mobiliuoju **POS** terminalu. Tokiu atveju jis turi galimybę pagauti kortelės duomenis, kurių kai kuriais atvejais gali pakakti atsiskaityti internetu.
 Pirmiausia išsiaiškinkime, kaip tiksliai atrodo bekontaktė operacija ir kokiais duomenimis keičiasi kortelė su **POS** terminalu. Kadangi esame per tingūs skaityti tūkstančius puslapių dokumentacijos, tiesiog perimsime keitimąsi fiziniu lygiu naudodami **Proxmark3 Pro**.
@@ -308,3 +308,8 @@ Terminalas siunčia komandą **0x50 0x00** _HALT_ + **0x57 0xcd** _CRC16_. Tai y
 Tada procedūra kartojama dar kartą, terminalas vėl pažadina kortelę (**WUPA**), tačiau nepatikrinus ar nėra konfliktų, iš karto atliekamas **SELECT**. Kodėl tai daroma - nežinau, galbūt tai yra patikimesnis būdas nustatyti konfliktus tarp kelių kortelių. Antrą kartą terminalas jau siunčia komandą **0xE0 0x80** _Request Answer to Select_ (**RATS**) + **0x31 0x73** _CRC16_. Kortelė atsako **0x05 0x78 0x80 0x70 0x02** Atsakymas pasirenkant atsakymą (**ATS**) + **0xA5 0x46** _CRC16_.
 
 **Answer_to_Select** - atsakymas panašus į **Answer To Reset** (_ATR_). Jame pateikiama informacija apie maksimalų kadro dydį ir nuorodos lygio parametrus. Šiame etape baigiamas žemo lygio komunikacija, tada keitimasis pradedamas aukštesnio lygio protokolu, priklausomai nuo kortelėje esančios programos. **SELECT** operacija yra vienoda visoms **ISO 14443A** bekontaktėms kortelėms, įskaitant **NFC** žymas, viešojo transporto bilietus ir kt.
+
+#### Galimų programų užklausa – SELECT PPSE
+
+Ryšiui su **EMV** kortele visada prasideda nuskaitant **PPSE** (mokėjimo sistemos aplinka). Terminalas klausia kortelės, kokias mokėjimo programas ji turi. Dažniausiai tai yra viena programa, kaip ir mūsų pavyzdyje - **VISA**. Tačiau yra kortelių su keliomis mokėjimo programomis. Tai gali būti **JCB** arba **UnionPay** mokėjimo sistemos programa. Tokios kortelės vadinamos **Co-Badged**.
+
