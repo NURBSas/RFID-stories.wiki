@@ -264,7 +264,6 @@ Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave E
      T<< 20 fc 70
      R>> e0 80 31 73
      T<< 05 78 80 70 02 a5 46
-     R>> 02 00 a4 04 00 0e 32 50 41 59 2e 53 59 53 2e 44 44 46 30 31 00 e0 42 
 
 #### Išanalizuokime kiekvieną liniją atskirai.
 
@@ -303,19 +302,9 @@ Terminalas nuolat siunčia komandą **0x52 Wake-up** (**WUPA**), o kai tik korte
 Gavęs **ATQA** atsakymą, terminalas pradeda susidūrimo aptikimo procedūrą, kad nustatytų, ar veiksmų lauke yra daugiau nei viena kortelė. Komanda **0x93 0x20** _Select cascade level 1_ (**SEL CL1**) ragina visas išorines korteles pranešti apie pirmąją savo **UID** dalį.
 Kortelė atsako **0x08 0xFE 0xE4 0xEC 0xFE** , pirmieji keturi baitai yra **Apple Pay** virtualios kortelės **UID** ir kontrolinė suma 0xFE _Bit Count Check_ (**BCC**) pabaigoje. Gavęs kortelių identifikatorius, skaitytuvas prieina prie konkrečios kortelės su komanda **0x93 0x70** (**SELECT**). Po komandos nurodomas kortelės **UID** -> **0x08 0xfe 0xe4 0xec** + **0xfe** _BCC_ + **0xdd 0x6e** _CRC16_. Kortelė atsako **0x20** _Select Acknowledge_ (**SAK**) + **0xfc 0x70** _CRC16_.
 
-Jei atliekant šį veiksmą gaunami keli **SAK** atsakymai, skaitytuvas gali sumažinti **UID** ilgį komandoje **SELECT**, kol atsakys viena kortelė. Tačiau kaip buvo minėta aukščiau, kai kurie **POS** terminalai atsisako tęsti, jei šiame etape aptinkami susidūrimai, ty kelių kortelių buvimas vienu metu.
+Jei atliekant šį veiksmą gaunami keli **SAK** atsakymai, skaitytuvas gali sumažinti **UID** ilgį komandoje **SELECT**, kol atsakys viena kortelė. Tačiau kaip buvo minėta aukščiau, kai kurie **POS** terminalai atsisako tęsti, jei šiame etape aptinkami susidūrimai, ty kelių kortelių buvimas vienu metu. **UID** ilgis gali būti 4, 7 arba 10 baitų. Visų mano sutiktų banko kortelių, įskaitant **Apple Pay**, **UID** buvo 4 baitai. Įdomu tai, kad **Apple Pay** generuoja skirtingą **UID** per braukimą, skirtingai nei fizinėse kortelėse, kur **UID** paprastai yra pastovus. Esu tikras, kad tai daroma tam, kad **iPhone** nebūtų naudojami kaip primityvios prieigos kortelės, nes **UID** pagrįstos prieigos kontrolės sistemos vis dar yra labai populiarios.
 
-    UID ilgis gali būti 4, 7 arba 10 baitų. Visų mano sutiktų banko kortelių, įskaitant „Apple Pay“, UID buvo 4 baitai. Įdomu tai, kad Apple Pay generuoja skirtingą UID per braukimą, skirtingai nei fizinėse kortelėse, kur UID paprastai yra pastovus. Esu tikras, kad tai daroma tam, kad „iPhone“ nebūtų naudojami kaip primityvios prieigos kortelės, nes UID pagrįstos prieigos kontrolės sistemos vis dar yra labai populiarios.
+Terminalas siunčia komandą **0x50 0x00** _HALT_ + **0x57 0xcd** _CRC16_. Tai yra pabaigos komanda.
+Tada procedūra kartojama dar kartą, terminalas vėl pažadina kortelę (**WUPA**), tačiau nepatikrinus ar nėra konfliktų, iš karto atliekamas **SELECT**. Kodėl tai daroma - nežinau, galbūt tai yra patikimesnis būdas nustatyti konfliktus tarp kelių kortelių. Antrą kartą terminalas jau siunčia komandą **0xE0 0x80** _Request Answer to Select_ (**RATS**) + **0x31 0x73** _CRC16_. Kortelė atsako **0x05 0x78 0x80 0x70 0x02** Atsakymas pasirenkant atsakymą (**ATS**) + **0xA5 0x46** _CRC16_.
 
-
-Skaitytojas siunčia komandą 0x50 0x00 HALT + 0x57 0xcd CRC16. Tai yra pabaigos komanda.
-
-Tada procedūra kartojama dar kartą, skaitytuvas vėl pažadina kortelę (WUPA), tačiau nepatikrinus, ar nėra susidūrimų, iš karto atliekamas SELECT. Kodėl tai daroma - nežinau, galbūt tai yra patikimesnis būdas nustatyti susidūrimus.
-
-Antrą kartą skaitytuvas jau siunčia komandą 0xE0 0x80 Request Answer to Select (RATS) + 0x31 0x73 CRC16.
-
-Kortelė atsako 0x05 0x78 0x80 0x70 0x02 Atsakymas pasirenkant atsakymą (ATS) + 0xA5 0x46 CRC16.
-
-[Atsakykite, kad pasirinktumėte](https://translate.google.com/website?sl=auto&tl=lt&hl=en&client=webapp&u=https://de.wikipedia.org/wiki/Answer_to_Select)- atsakymas panašus į adresatų kortelių atsakymą į atstatymą (ATR). Jame pateikiama informacija apie maksimalų kadro dydį ir nuorodos sluoksnio parametrus.
-
-Šiame etape baigiamas „kanalo“ lygis, tada keitimasis pradedamas aukštesnio lygio protokolu, priklausomai nuo kortelėje esančios programos. SELECT operacija yra vienoda visoms ISO 14443A bekontaktėms kortelėms, įskaitant NFC žymas, viešojo transporto bilietus ir kt.
+**Answer_to_Select** - atsakymas panašus į **Answer To Reset** (_ATR_). Jame pateikiama informacija apie maksimalų kadro dydį ir nuorodos lygio parametrus. Šiame etape baigiamas žemo lygio komunikacija, tada keitimasis pradedamas aukštesnio lygio protokolu, priklausomai nuo kortelėje esančios programos. **SELECT** operacija yra vienoda visoms **ISO 14443A** bekontaktėms kortelėms, įskaitant **NFC** žymas, viešojo transporto bilietus ir kt.
