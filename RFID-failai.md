@@ -264,6 +264,7 @@ Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave E
      T<< 20 fc 70
      R>> e0 80 31 73
      T<< 05 78 80 70 02 a5 46
+     R>> 02 00 a4 04 00 0e 32 50 41 59 2e 53 59 53 2e 44 44 46 30 31 00 e0 42
 
 #### Išanalizuokime kiekvieną liniją atskirai.
 
@@ -312,4 +313,12 @@ Tada procedūra kartojama dar kartą, terminalas vėl pažadina kortelę (**WUPA
 #### Galimų programų užklausa – SELECT PPSE
 
 Ryšiui su **EMV** kortele visada prasideda nuskaitant **PPSE** (mokėjimo sistemos aplinka). Terminalas klausia kortelės, kokias mokėjimo programas ji turi. Dažniausiai tai yra viena programa, kaip ir mūsų pavyzdyje - **VISA**. Tačiau yra kortelių su keliomis mokėjimo programomis. Tai gali būti **JCB** arba **UnionPay** mokėjimo sistemos programa. Tokios kortelės vadinamos **Co-Badged**.
+
+#### SELECT PPSE APDU komanda
+
+     **00 A4 04 00 0E 32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 00**
+     00 A4 04 00 // komanda _SELECT_ 
+     0E // ilgis _command data_ (14 baitų)
+     32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 // _command data_ 2PAY.SYS.DDF01
+     00 // pabaigos markeris
 
