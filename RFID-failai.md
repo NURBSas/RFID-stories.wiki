@@ -189,7 +189,11 @@ _(šaltinis: miro.medium.com)_
 
 Atsiskaitant telefonu **POS** terminalas mato įprastą **VISA** arba **MasterCard** kortelę ir su ja bendrauja taip pat, kaip su fizine kortele. Virtualioje _tokeno_ kortelėje yra visi įprastos kortelės atributai: **PAN** numeris, galiojimo data ir pan. Tuo pačiu metu virtualios kortelės numeris ir galiojimo laikas skiriasi nuo susietos originalios kortelės.
 
-#### Eksperimentas jo kąštai ir galimybės
+
+### Eksperimentas pasisavinti pinigus per POS terminalą, jo kąštai ir galimybės.
+
+![POS steal](https://www.investsmall.co/wp-content/uploads/2020/12/pos-machines-1024x797.jpg)
+_(šaltinis: investsmall.co)_
 
 Darysime prielaidą, kad **UAB** plius einamoji sąskaita - 300 eurų. Tada **POS** terminalas sukčiui kainuos 100 eurų. Supaprastinau savo hipotetinio sukčiaus gyvenimą, sumažinau atakos kainą. Juk kuo mažesnė atakos kaina, tuo lengviau ją įgyvendinti. Taigi, aferistas gavo **POS** terminalą ir eina į sausakimšą vietą, kad pavogtų pinigus iš jų kišenės.
 
