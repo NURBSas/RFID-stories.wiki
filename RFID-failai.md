@@ -243,26 +243,27 @@ Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave E
 
 **R>>** — **POS** terminalo siunčiami duomenys
 **T<<** — Banko kortelės siunčiami duomenys (mūsų atveju telefonas su **Apple Pay**)
-R>> 52
-R>> 52
-R>> 52
-R>> 52
-R>> 52
-R>> 52
-R>> 52
-T<< 04 00
-R>> 93 20
-T<< 08 fe e4 ec fe
-R>> 93 70 08 fe e4 ec fe dd 6e
-T<< 20 fc 70
-R>> 50 00 57 cd
-R>> 26
-R>> 52
-T<< 04 00
-R>> 93 70 08 fe e4 ec fe dd 6e
-T<< 20 fc 70
-R>> e0 80 31 73
-T<< 05 78 80 70 02 a5 46 
+
+     R>> 52
+     R>> 52
+     R>> 52
+     R>> 52
+     R>> 52
+     R>> 52
+     R>> 52
+     T<< 04 00
+     R>> 93 20
+     T<< 08 fe e4 ec fe
+     R>> 93 70 08 fe e4 ec fe dd 6e
+     T<< 20 fc 70
+     R>> 50 00 57 cd
+     R>> 26
+     R>> 52
+     T<< 04 00
+     R>> 93 70 08 fe e4 ec fe dd 6e
+     T<< 20 fc 70
+     R>> e0 80 31 73
+     T<< 05 78 80 70 02 a5 46 
 
 #### Išanalizuokime kiekvieną linijos iš perimto išmetimo eilutę atskirai.
 
@@ -276,23 +277,50 @@ Svarbus skirtumas tarp įprastos mokėjimo kortelės ir **Apple Pay** yra tas, k
 
 #### **Rezultate:**
 
-R>> 52 // WUPA (wake up)
-R>> 52 // WUPA
-R>> 52 // WUPA
-R>> 52 // WUPA
-R>> 52 // WUPA
-R>> 52 // WUPA
-R>> 52 // WUPA
-T<< 04 00 // ATQA (Answer To Request type A) 
-R>> 93 20 // Select cascade 1 (Anti Collision CL1 SEL)
-T<< 08 fe e4 ec fe // UID (4 bytes) + BCC (Bit Count Check)
-R>> 93 70 08 fe e4 ec fe dd 6e // SEL (select tag 0x9370) + UID + CRC16
-T<< 20 fc 70  // SAK (Select Acknowledge 0x20) + CRC16 
-R>> 50 00 57 cd // HALT (Disable communocaion 0x5000) + CRC16
-R>> 26 // REQA
-R>> 52 // WUPA
-T<< 04 00 // ATQA
-R>> 93 70 08 fe e4 ec fe dd 6e // SELECT
-T<< 20 fc 70 // SAK
-R>> e0 80 31 73 // RATS (Request Answer to Select 0xE080) + CRC16
-T<< 05 78 80 70 02 a5 46 // ATS (Answer to select response)
+     R>> 52 // WUPA (wake up)
+     R>> 52 // WUPA
+     R>> 52 // WUPA
+     R>> 52 // WUPA
+     R>> 52 // WUPA
+     R>> 52 // WUPA
+     R>> 52 // WUPA
+     T<< 04 00 // ATQA (Answer To Request type A) 
+     R>> 93 20 // Select cascade 1 (Anti Collision CL1 SEL)
+     T<< 08 fe e4 ec fe // UID (4 bytes) + BCC (Bit Count Check)
+     R>> 93 70 08 fe e4 ec fe dd 6e // SEL (select tag 0x9370) + UID + CRC16
+     T<< 20 fc 70  // SAK (Select Acknowledge 0x20) + CRC16 
+     R>> 50 00 57 cd // HALT (Disable communocaion 0x5000) + CRC16
+     R>> 26 // REQA
+     R>> 52 // WUPA
+     T<< 04 00 // ATQA
+     R>> 93 70 08 fe e4 ec fe dd 6e // SELECT
+     T<< 20 fc 70 // SAK
+     R>> e0 80 31 73 // RATS (Request Answer to Select 0xE080) + CRC16
+     T<< 05 78 80 70 02 a5 46 // ATS (Answer to select response)
+
+Terminalas nuolat siunčia komandą 0x52 Wake-up (WUPA), o kai tik kortelė atsiranda veiksmų laukelyje, jis atsako komanda Answer To Request type A (ATQA), mūsų atveju tai yra 0x04 0x00 . ATQA atsakas gali skirtis priklausomai nuo lusto gamintojų.
+
+Gavęs ATQA atsakymą, terminalas pradeda susidūrimo aptikimo procedūrą, kad nustatytų, ar veiksmų lauke yra daugiau nei viena kortelė. Komanda 0x93 0x20 Select kaskados 1 lygis (SEL CL1) ragina visas veiksmo lauko korteles pranešti apie pirmąją savo UID dalį.
+
+Kortelė atsako 0x08 0xFE 0xE4 0xEC 0xFE , pirmieji keturi baitai yra Apple Pay virtualios kortelės UID ir kontrolinė suma 0xFEBitų skaičiaus patikrinimas (BCC) pabaigoje.
+
+Gavęs kortelių identifikatorius, skaitytuvas prieina prie konkrečios kortelės su komanda 0x93 0x70 (SELECT). Po komandos nurodomas kortelės UID 0x08 0xfe 0xe4 0xec + 0xfe BCC + 0xdd 0x6e CRC16.
+
+Kortelė atsako 0x20 Select Acknowledge (SAK) + 0xfc 0x70 CRC16.
+
+Jei atliekant šį veiksmą gaunami keli SAK atsakymai, skaitytuvas GALI sumažinti UID ilgį komandoje SELECT, kol atsakys viena kortelė. Tačiau, kaip parodyta aukščiau, kai kurie POS terminalai atsisako tęsti, jei šiame etape aptinkami susidūrimai, ty kelių kortelių buvimas vienu metu.
+
+    UID ilgis gali būti 4, 7 arba 10 baitų. Visų mano sutiktų banko kortelių, įskaitant „Apple Pay“, UID buvo 4 baitai. Įdomu tai, kad Apple Pay generuoja skirtingą UID per braukimą, skirtingai nei fizinėse kortelėse, kur UID paprastai yra pastovus. Esu tikras, kad tai daroma tam, kad „iPhone“ nebūtų naudojami kaip primityvios prieigos kortelės, nes UID pagrįstos prieigos kontrolės sistemos vis dar yra labai populiarios.
+
+
+Skaitytojas siunčia komandą 0x50 0x00 HALT + 0x57 0xcd CRC16. Tai yra pabaigos komanda.
+
+Tada procedūra kartojama dar kartą, skaitytuvas vėl pažadina kortelę (WUPA), tačiau nepatikrinus, ar nėra susidūrimų, iš karto atliekamas SELECT. Kodėl tai daroma - nežinau, galbūt tai yra patikimesnis būdas nustatyti susidūrimus.
+
+Antrą kartą skaitytuvas jau siunčia komandą 0xE0 0x80 Request Answer to Select (RATS) + 0x31 0x73 CRC16.
+
+Kortelė atsako 0x05 0x78 0x80 0x70 0x02 Atsakymas pasirenkant atsakymą (ATS) + 0xA5 0x46 CRC16.
+
+[Atsakykite, kad pasirinktumėte](https://translate.google.com/website?sl=auto&tl=lt&hl=en&client=webapp&u=https://de.wikipedia.org/wiki/Answer_to_Select)- atsakymas panašus į adresatų kortelių atsakymą į atstatymą (ATR). Jame pateikiama informacija apie maksimalų kadro dydį ir nuorodos sluoksnio parametrus.
+
+Šiame etape baigiamas „kanalo“ lygis, tada keitimasis pradedamas aukštesnio lygio protokolu, priklausomai nuo kortelėje esančios programos. SELECT operacija yra vienoda visoms ISO 14443A bekontaktėms kortelėms, įskaitant NFC žymas, viešojo transporto bilietus ir kt.
