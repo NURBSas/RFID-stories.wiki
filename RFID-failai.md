@@ -230,3 +230,69 @@ Iš tikrųjų ne viskas taip paprasta. Pinigai į sukčiaus sąskaitą bus įska
 
 Išpuolio kaina mūsų scenarijuje yra 400 eurų. Realiai ji bus kelis kartus didesnė, tad norint pasipelnyti sukčiui prireiks kur kas daugiau pastangų. Pagal mūsų scenarijų sukčius visada nurašo 29 eurus, o tai greičiausiai suaktyvins kovos su sukčiavimu sistemą įsigyjančio banko pusėje. Realiai sukčiai turės nurašyti mažesnes sumas. Norint bent jau susigrąžinti investicijas, sukčiui reikės apšvarinti kelis šimtus aukų. Net jei keliolika jų susisieks su išdavusiu banku ir užginčys operaciją, sukčiaus sąskaita greičiausiai bus užblokuota. Scenarijus, kad įsigyjantis bankas susitartu su sukčiumi mažai tikėtinas, nes licencija eksploatuoti **IMS** kainuoja daug daugiau nei bet koks galimas pelnas iš tokio sukčiavimo.
 Realiai sėkmingų nurašymų procentas vargu ar viršys 10%. Taigi, nepaisant to kad teoriškai tokia ataka yra įmanoma, praktiškai ji pasirodo nepalanki ir itin sunkiai įgyvendinama. Galimybė gauti bent šiek tiek pelno yra tokia maža, kad dėl to visa idėja netenka prasmės.
+
+#### Kitas vagystės scenarijus – Piktasis POS
+
+Tarkime, mūsų aferistas dirba prie kasos parduotuvėje arba kurjeris su mobiliuoju **POS** terminalu. Tokiu atveju jis turi galimybę pagauti kortelės duomenis, kurių kai kuriais atvejais gali pakakti atsiskaityti internetu.
+Pirmiausia išsiaiškinkime, kaip tiksliai atrodo bekontaktė operacija ir kokiais duomenimis keičiasi kortelė su **POS** terminalu. Kadangi esame per tingūs skaityti tūkstančius puslapių dokumentacijos, tiesiog perimsime keitimąsi fiziniu lygiu naudodami **Proxmark3 Pro**.
+Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave EMV** specifikacijos. Tai yra parašo formato ir kai kurių duomenų skirtumas. Bet mums tai neaktualu. **Proxmark3 Pro** yra visiškai atviro kodo _sniferiu_, kuris išsaugo užfiksuotas **APDU** komandas SD kortelėje. _Sniferio_ antena yra tarp terminalo ir kortelės ir pasyviai fiksuoja visą perduodamą informaciją. Žvelgiant į ateitį reiktų pasakyti kad šiuo lygiu mokėjimas telefonu ir įprasta plastikine kortele nesiskiria. **POS** terminalui tai yra įprasta **VISA** kortelė. Tačiau atsiskaityti telefonu daug saugiau nei fizine kortele, kodėl vėliau pamatysime.
+
+#### EMV protokolo analizė
+
+Štai kaip atrodo įrašytas sąvartynas mokant už saldainį ir vandens butelį, kurių bendra kaina yra 3,50 euro. Naudojant **Apple Pay**:
+
+**R>>** — **POS** terminalo siunčiami duomenys
+**T<<** — Banko kortelės siunčiami duomenys (mūsų atveju telefonas su **Apple Pay**)
+R>> 52
+R>> 52
+R>> 52
+R>> 52
+R>> 52
+R>> 52
+R>> 52
+T<< 04 00
+R>> 93 20
+T<< 08 fe e4 ec fe
+R>> 93 70 08 fe e4 ec fe dd 6e
+T<< 20 fc 70
+R>> 50 00 57 cd
+R>> 26
+R>> 52
+T<< 04 00
+R>> 93 70 08 fe e4 ec fe dd 6e
+T<< 20 fc 70
+R>> e0 80 31 73
+T<< 05 78 80 70 02 a5 46 
+
+#### Išanalizuokime kiekvieną linijos iš perimto išmetimo eilutę atskirai.
+
+Keitimo pradžioje terminalas užmezga ryšį su kortele nuorodos lygiu. Tiems, kurie yra susipažinę su tinklais ir **OSI** modeliu, bus patogu galvoti apie tai kaip apie **L2** lygį, o kortelės **UID** (_unikalus identifikatorius_) - kaip pagrindinio kompiuterio **MAC** adresą.
+
+* Pagal **ISO-14443** standarto terminologiją:
+* **PCD** (proximity coupling device) yra skaitytuvo pavadinimas, mūsų atveju tai yra **POS** terminalas.
+* **PICC** (proximity integrinio grandyno kortelė) yra kortelė, mūsų atveju šį vaidmenį atlieka telefonas.
+
+Svarbus skirtumas tarp įprastos mokėjimo kortelės ir **Apple Pay** yra tas, kad kortelė visada yra prieinama skaitymui ir niekaip neleidžia kontroliuoti skaitymo proceso. Ją galima nekontroliuojamai perskaityti per drabužius, o telefonas, patekęs į skaitytuvo veikimo lauką, ragina vartotoją aktyvuoti virtualią kortelę. Kol vartotojas nepatvirtina, telefonas neperduoda jokių duomenų, o skaitytuvas net nežino, kad šalia yra virtuali kortelė. 
+
+#### **Rezultate:**
+
+R>> 52 // WUPA (wake up)
+R>> 52 // WUPA
+R>> 52 // WUPA
+R>> 52 // WUPA
+R>> 52 // WUPA
+R>> 52 // WUPA
+R>> 52 // WUPA
+T<< 04 00 // ATQA (Answer To Request type A) 
+R>> 93 20 // Select cascade 1 (Anti Collision CL1 SEL)
+T<< 08 fe e4 ec fe // UID (4 bytes) + BCC (Bit Count Check)
+R>> 93 70 08 fe e4 ec fe dd 6e // SEL (select tag 0x9370) + UID + CRC16
+T<< 20 fc 70  // SAK (Select Acknowledge 0x20) + CRC16 
+R>> 50 00 57 cd // HALT (Disable communocaion 0x5000) + CRC16
+R>> 26 // REQA
+R>> 52 // WUPA
+T<< 04 00 // ATQA
+R>> 93 70 08 fe e4 ec fe dd 6e // SELECT
+T<< 20 fc 70 // SAK
+R>> e0 80 31 73 // RATS (Request Answer to Select 0xE080) + CRC16
+T<< 05 78 80 70 02 a5 46 // ATS (Answer to select response)
