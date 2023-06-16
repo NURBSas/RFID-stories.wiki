@@ -265,6 +265,7 @@ Yra tam tikrų skirtumų tarp **MasterCard** **PayPass** ir **Visa** **payWave E
      R>> e0 80 31 73
      T<< 05 78 80 70 02 a5 46
      R>> 02 00 a4 04 00 0e 32 50 41 59 2e 53 59 53 2e 44 44 46 30 31 00 e0 42
+     T<< 02 6f 23 84 0e 32 50 41 59 2e 53 59 53 2e 44 44 46 30 31 a5 11 bf 0c 0e 61 0c 4f 07 a0 00 00 00 03 10 10 87 01 01 90 00 4b b3
 
 #### Išanalizuokime kiekvieną liniją atskirai.
 
@@ -316,9 +317,13 @@ Ryšiui su **EMV** kortele visada prasideda nuskaitant **PPSE** (mokėjimo siste
 
 #### SELECT PPSE APDU komanda
 
-     **00 A4 04 00 0E 32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 00**
+     00 A4 04 00 0E 32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 00
      00 A4 04 00 // komanda _SELECT_ 
      0E // ilgis _command data_ (14 baitų)
      32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 // _command data_ 2PAY.SYS.DDF01
      00 // pabaigos markeris
+
+#### Atsakymas į SELECT PPSE
+
+     6F 23 84 0E 32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 A5 11 BF 0C 0E 61 0C 4F 07 A0 00 00 00 03 10 10 87 01 01 90 00
 
