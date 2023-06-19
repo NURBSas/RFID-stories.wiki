@@ -329,7 +329,8 @@ Ryšiui su **EMV** kortele visada prasideda nuskaitant **PPSE** (mokėjimo siste
      6F 23 84 0E 32 50 41 59 2E 53 59 53 2E 44 44 46 30 31 A5 11 BF 0C 
      0E 61 0C 4F 07 A0 00 00 00 03 10 10 87 01 01 90 00
 
-Patogumui paanalizuokime atsakymą naudodami internetinį **TVL** analizatorių.
+Patogumui paanalizuokime atsakymą naudodami internetinį **TVL** analizatorių. 
+Nuoroda į reikšmes: [TVL reikšmės](https://iso8583.info/lib/EMV/TLVs)
 
      X6F: # ISO 7816 Template, File Control Parameters and File Management Data (FCI)
      tag: 6F
