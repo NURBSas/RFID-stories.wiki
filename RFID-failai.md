@@ -355,8 +355,14 @@ Patogumui paanalizuokime atsakymą naudodami internetinį **TVL** analizatorių.
      tag: 4F
      len: 07 #[7]
      val: # AID, Card (VISA debit or credit)
-     RID:
-     PIX:
+     RID: "A000000003" # Registered Application Provider Identifier  (RID) Visa international
+     PIX: "1010" # Propietary Application Identifier Extension (PIX)
+     x87: # EMV, Application Priority Indicator
+     tag: 87
+     len: 01 #[1]
+     val: # Application Priority Indicator
+     S01: 0 # Application may be selected without confirmation of cardholder
+     S02: 1 # No priority assigned
 
 Iš viso to mus domina tik mokėjimo paraiškos identifikatorius (AID). Šiuo atveju vertė yra A0000000031010 , ty Visa International.
 AID pažymėtas 4F žymekliu . Antrasis bitas po žymeklio yra jame esančių duomenų ilgis. Nors AID ilgis gali svyruoti nuo 5 iki 16 baitų, daugeliu atvejų jis yra 7 baitai.
