@@ -331,7 +331,39 @@ Ryšiui su **EMV** kortele visada prasideda nuskaitant **PPSE** (mokėjimo siste
 
 Patogumui paanalizuokime atsakymą naudodami internetinį **TVL** analizatorių.
 
+     X6F: # ISO 7816 Template, File Control Parameters and File Management Data (FCI)
+     tag: 6F
+     len: 23 #[35]
+     val:
+     x84: # EMV, Dedicated File (DF) Name
+     tag: 84
+     len: 0E #[14]
+     val: # "325041592E5359532E4444463031" # Dedicatet File (DF) Name
+     xA5: # EMV, Template, FCI A5
+     tag: A5
+     len: 11 #[17]
+     val:
+     xBF0C: # EMV, FCI Issuer Discretionary Data
+     tag: BF0C
+     len: 0E #[14]
+     val: # FCI Issuer Discretionary Data
+     x61: # ISO 7816, Template, Application
+     tag: 61
+     len: 0C #[12]
+     val: # Template, Application
+     x4F: # ISO 7816, Application Identifier (AID), Card
+     tag: 4F
+     len: 07 #[7]
+     val: # AID, Card (VISA debit or credit)
+     RID:
+     PIX:
 
 Iš viso to mus domina tik mokėjimo paraiškos identifikatorius (AID). Šiuo atveju vertė yra A0000000031010 , ty Visa International.
 AID pažymėtas 4F žymekliu . Antrasis bitas po žymeklio yra jame esančių duomenų ilgis. Nors AID ilgis gali svyruoti nuo 5 iki 16 baitų, daugeliu atvejų jis yra 7 baitai.
-Kai kurie populiarūs AIDS
+
+#### Vieni iš populiaresnių AID reikšmių
+
+     A0000000031010 Visa International
+     A0000000032020 Visa International
+     A0000000041010 Mastercard International
+     A0000000043060 Mastercard International United States Maestro (Debit)
