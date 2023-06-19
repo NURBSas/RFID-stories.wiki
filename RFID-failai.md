@@ -374,3 +374,21 @@ AID pažymėtas 4F žymekliu . Antrasis bitas po žymeklio yra jame esančių du
      A0000000032020 Visa International
      A0000000041010 Mastercard International
      A0000000043060 Mastercard International United States Maestro (Debit)
+
+Paraiškos prioriteto indikatorius – nurodo mokėjimo paraiškų prioritetą. 
+
+#### Mokėjimo programos paleidimas – SELECT AID
+
+     '00 A4 04 00 07 A0 00 00 00 03 10 10'
+     00 A4 04 00 // komanda "Select" 
+     07 // command data reikšmė (7 baitai)
+     A0 00 00 00 03 10 10 // AID Visa International
+
+Pasirinkus norimą mokėjimo programą, terminalas ją paleidžia. 
+
+#### PDOL (Processing Options Data Object List)
+
+     6f 31 84 07 a0 00 00 00 03 10 10 a5 26 9f 38 18 9f 66 04 9f 02 06 9f 03 06 9f 1a 02 
+     95 05 5f 2a 02 9a 03 9c 01 9f 37 04 bf 0c 08 9f 5a 05 60 08 40 06 43 90 00
+
+
