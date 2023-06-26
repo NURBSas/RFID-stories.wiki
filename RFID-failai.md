@@ -333,35 +333,35 @@ Patogumui paanalizuokime atsakymą naudodami internetinį **TVL** analizatorių.
 Nuoroda į reikšmes: [TVL reikšmės](https://iso8583.info/lib/EMV/TLVs)
 
      X6F: # ISO 7816 Template, File Control Parameters and File Management Data (FCI)
-     tag: 6F
-     len: 23 #[35]
-     val:
+      tag: 6F
+      len: 23 #[35]
+      val:
      x84: # EMV, Dedicated File (DF) Name
-     tag: 84
-     len: 0E #[14]
-     val: # "325041592E5359532E4444463031" # Dedicatet File (DF) Name
+      tag: 84
+      len: 0E #[14]
+      val: # "325041592E5359532E4444463031" # Dedicatet File (DF) Name
      xA5: # EMV, Template, FCI A5
-     tag: A5
-     len: 11 #[17]
-     val:
+      tag: A5
+      len: 11 #[17]
+      val:
      xBF0C: # EMV, FCI Issuer Discretionary Data
-     tag: BF0C
-     len: 0E #[14]
-     val: # FCI Issuer Discretionary Data
+      tag: BF0C
+      len: 0E #[14]
+      val: # FCI Issuer Discretionary Data
      x61: # ISO 7816, Template, Application
-     tag: 61
-     len: 0C #[12]
-     val: # Template, Application
+      tag: 61
+      len: 0C #[12]
+      val: # Template, Application
      x4F: # ISO 7816, Application Identifier (AID), Card
-     tag: 4F
-     len: 07 #[7]
-     val: # AID, Card (VISA debit or credit)
+      tag: 4F
+      len: 07 #[7]
+      val: # AID, Card (VISA debit or credit)
      RID: "A000000003" # Registered Application Provider Identifier  (RID) Visa international
      PIX: "1010" # Propietary Application Identifier Extension (PIX)
      x87: # EMV, Application Priority Indicator
-     tag: 87
-     len: 01 #[1]
-     val: # Application Priority Indicator
+      tag: 87
+      len: 01 #[1]
+      val: # Application Priority Indicator
      S01: 0 # Application may be selected without confirmation of cardholder
      S02: 1 # No priority assigned
 
@@ -392,3 +392,55 @@ Pasirinkus norimą mokėjimo programą, terminalas ją paleidžia.
      95 05 5f 2a 02 9a 03 9c 01 9f 37 04 bf 0c 08 9f 5a 05 60 08 40 06 43 90 00
 
 #### Išanalizuokime atsakymą analizatoriumi.
+
+     x6F: # ISO 7816, Template, File Control Parameters and File Management Data (FCI)
+      tag: "6F"
+      len: "31" #[49]
+      val:
+     x84: # EMV, Dedicated File (DF) Name
+      tag: "84"
+      len: "07" #[7]
+      val: # Dedicated File (DF) Name. [Visa debit or credit]
+     RID: "A000000003" # Registered Application Provider Identifier (RID) [Visa International] 
+     PIX: "1010" # Proprietary Application Identifier Extension (PIX)
+     xA5: # EMV, Template, FCI A5
+      tag: "A5" 
+      len: "26" #[38]
+      val:
+     x9F38: # EMV, Processing Options DOL (PDOL) 
+      tag: "9F38" 
+      len: "18" #[24]
+     val: # Processing Options DOL (PDOL).
+      x9F66: "9F6604"
+      x9F02: "9F0206" # EMV, Authorised Amount (Numeric)
+      x9F03: "9F0306" # EMV, Amount, Other (Numeric)
+      X9F1A: "9F1A02" # EMV, Country Code, Terminal
+      x95: "9505" # EMV, Terminal Verification Results (TVR)
+      x5F2A: "5F2A02" # ISO 7816, Currency Code, Transaction
+      x9A: "9A03" # EMV, Date, Transaction
+      x9C: "9C01" # EMV, Transaction Type
+      x9F37: "9F3704" # EMV, Unpredictable Number
+     xBFOC: # EMV, FCI Issuer Discretionary Data tag: "BFOC" len: "08" #[8]
+     val: # FCI Issuer Discretionary Data.
+     x9F5A:
+      tag: "9F5A"
+      len: "05" #[5]
+      val: "6008400643"
+
+Reaguodama į mokėjimo programos paleidimą, kortelė siunčia parametrų rinkinį, kurį tikisi gauti iš terminalo – **PDOL** (_Processing Options Data Object List_). Terminalas turi atsakyti griežtai pagal šią seką.
+
+**PDOL** gali skirtis priklausomai nuo kortelės. Bendras **PDOL** parametrų skaičius yra kelios dešimtys. 
+Pažvelkime į **PDOL** atidžiau. Po žymeklio nurodytas ilgis yra griežtai nustatomas atsakymo iš terminalo į šią užklausą. Tuščias atsakymas užpildomas nuliais iki norimo ilgio.
+
+#### PDOL užklausos analizė:
+
+     9F 38 18 // Pradžios markeris **PDOL**. ilgis 18 (24 baitai) 
+     9F 66 (длина 04) // Terminal Transaction Qualifiers (TTQ). Набор поддерживаемых терминалом протоколов. 
+     9F 02 (длина 06) // Сумма списания
+     9F 03 (длина 06) // вторая сумма
+     9F 1A (длина 02) // Код страны в формате ISO3166-1
+     95 (длина 05) // Terminal Verification Results
+     5F 2A (длина 02) // Код валюты, в которой работает терминал, в формате ISO4217
+     9A (длина 03) // Дата в формате YYMMDD
+     9C (длина 01) // Тип транзакции 
+     9F 37 (длина 04) // Случайное число 
