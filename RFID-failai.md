@@ -504,14 +504,41 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
      x9F10: # VCPS, Issuer Application Data (IAD) 
       tag: "9F10" 
       len: "20" #[32]
-      val: # Issuer Application Data (IAD). len: "IF" #	[31]
-CVN: "4A" # Cryptogram Version Number (CVN) [74] DKIv2: "FF" # Derivation Key Index (DKI) [255] - CVRv2: # Card Verification Results len: "3332************3030" # RFU IDDv2: 'T010****************************************0000" # Issuer Discretionary data - x9F6C: # VCPS, Card Transaction Qualifiers (CTQ) tag: "9F6C" len: "02" #	[2]
--	val: # Card Transaction Qualifiers (CTQ).
-BOI: "00"
--	0 - bit 1, Valid for contactless ATM transactions B02: "80"
--	1 - bit 8, CDCVM Performed - x57: # ISO 7816, Track 2, Equivalent Data tag: "57" len: "13" #	[19]
-val: '’4800********1756D********************F'' # Track 2, Equivalent Data. - x9F6E: # VCPS, Form Factor Indicator (FFI) tag: "9F6E" len: "04" #	[4]
--	val: # Form Factor Indicator (FFI).
-BOI: "23" # Consumer Payment Device Form Factor # 00011 - bits 5-1, Consumer mobile phone B02: "88" # 1 - bit 8, Passcode Capable # 1 - bit 4, Two-way Messaging
-B03: "00" B04: "00" - x9F27: # EMV, Cryptogram Information Data (CID) tag: "9F27" len: "01" #	[1]
-val: "80" # Cryptogram Information Data (CID). # 10 - bits 8-7, ARQC #	000 - bits 3-1 (Reason/Advice/Referral Code), No information given
+      val: # Issuer Application Data (IAD). 
+     len: "IF" #[31]
+     CVN: "4A" # Cryptogram Version Number (CVN) [74] 
+     DKIv2: "FF" # Derivation Key Index (DKI) [255]
+     CVRv2: # Card Verification Results 
+      len: "3332************3030" # RFU 
+     IDDv2: '0010****************************************0000" # Issuer Discretionary data
+     x9F6C: # VCPS, Card Transaction Qualifiers (CTQ) 
+      tag: "9F6C" 
+      len: "02" #[2]
+      val: # Card Transaction Qualifiers (CTQ).
+     BO1: "00"
+      0 - bit 1, Valid for contactless ATM transactions 
+     B02: "80"
+      1 - bit 8, CDCVM Performed
+     x57: # ISO 7816, Track 2, Equivalent Data 
+      tag: "57" 
+      len: "13" #[19]
+      val: '’4800********1756D********************F'' # Track 2, Equivalent Data.
+     x9F6E: # VCPS, Form Factor Indicator (FFI) 
+      tag: "9F6E" 
+      len: "04" #[4]
+      val: # Form Factor Indicator (FFI).
+     BO1: "23" # Consumer Payment Device Form Factor 
+     # ___00011 - bits 5-1, Consumer mobile phone 
+     B02: "88" 
+     # 1______ - bit 8, Passcode Capable 
+     # ___1___ - bit 4, Two-way Messaging
+     B03: "00" 
+     B04: "00"
+     x9F27: # EMV, Cryptogram Information Data (CID) 
+      tag: "9F27" 
+      len: "01" #[1]
+      val: "80" # Cryptogram Information Data (CID)
+      # 10____ - bits 8-7, ARQC
+      # ___000 - bits 3-1 (Reason/Advice/Referral Code), No information given
+
+_Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo programos parametrus. Mūsų atveju **AIP** yra _00 40_ . Apsvarstykite šio parametro reikšmes iš [EMV 4.3 3 knygos](https://www.emvco.com/wp-content/uploads/2017/05/EMV_v4.3_Book_3_Application_Specification_20120607062110791.pdf) .
