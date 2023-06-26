@@ -458,7 +458,7 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
      36 A0 40 00 // Terminal Transaction Qualifiers (TTQ)
      00 00 00 00 29 00 // nurašymo suma (29,00 eurai)
      00 00 00 00 00 00 // sekanti suma 
-     04 40 // Šalies kodas (440 - lietuva)
+     04 40 // Šalies kodas (440 - Lietuva)
      00 00 00 00 00 // Terminal Verification Results (TVR)
      04 40 // Valiuta (440 - euras) 
      23 03 23 // Data (23 kovo 2023)
@@ -469,3 +469,8 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
 
 #### Kortelės atsakymas į - GET PROCESSING OPTIONS
 
+     7762820200409404180101009F360202069F2608D6F56B8ABED78F239F10201F4AFF32A
+     00000000010030273000000004000000000000000000000000000009F6C020080571348
+     00997250511756D23122010000052099995F9F6E04238800009F2701809000
+
+Šiame atsakyme yra **VISA** specifinių duomenų laukų, todėl naudojau analizatorių, kuris palaiko [VISA kortelių bekontakčio mokėjimo specifikaciją (VCSP)](https://iso8583.info/lib/VISA/VCPS/).
