@@ -465,3 +465,6 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
      00 // Transakcijos tipas
      E0 11 01 03 // Atsitiktinis skaičius
 
+Šis atsakymas aiškiai parodo, kaip terminalas, esantis Lietuvoje, prašo nurašyti nuo kortelės 29,00 eurus. Atkreipkite dėmesį į atsitiktinį skaičių pabaigoje (_E0110103_). [9F37 Unpredictable Number](https://www.emvlab.org/emvtags/show/t9F37/) parametras. Tai pirmasis kriptografijos ženklas. Ateityje šį numerį kartu su operacijos duomenimis kortelė turės pasirašyti kriptografiniu parašu. Tai suteikia terminalui galimybę kontroliuoti parašo iš kortelės tinkamumą ir apsaugo nuo pakartotinių atakų.
+
+#### Žemėlapio atsakymas į GAUTI APDOROJIMO PARINKTIS
