@@ -541,4 +541,4 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
       # 10____ - bits 8-7, ARQC
       # ___000 - bits 3-1 (Reason/Advice/Referral Code), No information given
 
-_Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo programos parametrus. Mūsų atveju **AIP** yra _00 40_ . Apsvarstykite šio parametro reikšmes iš [EMV 4.3 3 knygos](https://www.emvco.com/wp-content/uploads/2017/05/EMV_v4.3_Book_3_Application_Specification_20120607062110791.pdf) .
+_Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo programos parametrus. Mūsų atveju **AIP** yra **00 40** . Apsvarstykime šio parametro reikšmes iš [EMV 4.3 3 knygos](https://www.emvco.com/wp-content/uploads/2017/05/EMV_v4.3_Book_3_Application_Specification_20120607062110791.pdf).
