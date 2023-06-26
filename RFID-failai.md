@@ -444,3 +444,24 @@ Pažvelkime į **PDOL** atidžiau. Po žymeklio nurodytas ilgis yra griežtai nu
      9A (длина 03) // Data YYMMDD formate
      9C (длина 01) // Transakcijos tipas 
      9F 37 (длина 04) // Atsitiktinis skaičius 
+
+Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijoms.
+
+#### Prašymas dėl išėmimo – GAUTI APDOROJIMO DUOMENYS:
+
+     '80A8000023832136A0400000000000290000000000000004400000000000044023032300E011010300'
+
+     80 A8 00 00 // Komanda GET PROCESSING OPTIONS (GPO)
+     23 // Visas užklausos ilgis (35 baitų)
+     83 // PDOL atsakymo markeris
+     21 // PDOL atsakymo ilgis (33 baitų)
+     36 A0 40 00 // Terminal Transaction Qualifiers (TTQ)
+     00 00 00 00 29 00 // nurašymo suma (29,00 eurai)
+     00 00 00 00 00 00 // sekanti suma 
+     04 40 // Šalies kodas (440 - lietuva)
+     00 00 00 00 00 // Terminal Verification Results (TVR)
+     04 40 // Valiuta (440 - euras) 
+     23 03 23 // Data (23 kovo 2023)
+     00 // Transakcijos tipas
+     E0 11 01 03 // Atsitiktinis skaičius
+
