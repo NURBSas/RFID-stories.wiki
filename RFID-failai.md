@@ -555,9 +555,9 @@ _Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo p
       |- |- |- |- |- |- |0 |- |On device cardholder verification is supported |
       |- |- |- |- |- |- |- |0 |CDA supported                                  |
       -------------------------------------------------------------------------
+
       -Antras baitas-
       |B8|B7|B6|B5|B4|B3|B2|B1|Meaning                                        |
-      -------------------------------------------------------------------------
       -------------------------------------------------------------------------
       |0 |- |- |- |- |- |- |- |EMV mode is supported                          |
       |- |0 |- |- |- |- |- |- |RFU                                            |
