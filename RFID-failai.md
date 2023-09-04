@@ -543,9 +543,14 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
 
 _Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo programos parametrus. Mūsų atveju **AIP** yra **00 40** . Apsvarstykime šio parametro reikšmes iš [EMV 4.3 3 knygos](https://www.emvco.com/wp-content/uploads/2017/05/EMV_v4.3_Book_3_Application_Specification_20120607062110791.pdf).
 
-      |B8|B7|B6|B5|B4|B3|B2|B1|Meaning                           |
-      ------------------------------------------------------------
-      |0 |- |- |- |- |- |- |- |RFU                               |
-      |- |0 |- |- |- |- |- |- |SDA supported                     |
-      |- |- |0 |- |- |- |- |- |DDA supported                     |
-      |- |- |- |0 |- |- |- |- |Cardholder verification supported |
+      |B8|B7|B6|B5|B4|B3|B2|B1|Meaning                                        |
+      -------------------------------------------------------------------------
+      |0 |- |- |- |- |- |- |- |RFU                                            |
+      |- |0 |- |- |- |- |- |- |SDA supported                                  |
+      |- |- |0 |- |- |- |- |- |DDA supported                                  |
+      |- |- |- |0 |- |- |- |- |Cardholder verification is supported           |
+      |- |- |- |- |0 |- |- |- |Therminal risk managment is to be performed    |
+      |- |- |- |- |- |0 |- |- |Issuer Authentication is supported             |
+      |- |- |- |- |- |- |0 |- |On device cardholder verification is supported |
+      |- |- |- |- |- |- |- |0 |CDA supported                                  |
+      -------------------------------------------------------------------------
