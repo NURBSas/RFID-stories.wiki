@@ -543,6 +543,7 @@ Iki šiol visi perduoti duomenys yra identiški visoms šios kortelės operacijo
 
 _Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo programos parametrus. Mūsų atveju **AIP** yra **00 40** . Apsvarstykime šio parametro reikšmes iš [EMV 4.3 3 knygos](https://www.emvco.com/wp-content/uploads/2017/05/EMV_v4.3_Book_3_Application_Specification_20120607062110791.pdf).
 
+      -Pirmas baitas-
       |B8|B7|B6|B5|B4|B3|B2|B1|Meaning                                        |
       -------------------------------------------------------------------------
       |0 |- |- |- |- |- |- |- |RFU                                            |
@@ -553,4 +554,17 @@ _Application Interchange Profile_ (**AIP**) – yra informacija apie mokėjimo p
       |- |- |- |- |- |0 |- |- |Issuer Authentication is supported             |
       |- |- |- |- |- |- |0 |- |On device cardholder verification is supported |
       |- |- |- |- |- |- |- |0 |CDA supported                                  |
+      -------------------------------------------------------------------------
+      -Antras baitas-
+      |B8|B7|B6|B5|B4|B3|B2|B1|Meaning                                        |
+      -------------------------------------------------------------------------
+      -------------------------------------------------------------------------
+      |0 |- |- |- |- |- |- |- |EMV mode is supported                          |
+      |- |0 |- |- |- |- |- |- |RFU                                            |
+      |- |- |0 |- |- |- |- |- |RFU                                            |
+      |- |- |- |0 |- |- |- |- |RFU                                            |
+      |- |- |- |- |0 |- |- |- |RFU                                            |
+      |- |- |- |- |- |0 |- |- |RFU                                            |
+      |- |- |- |- |- |- |0 |- |RFU                                            |
+      |- |- |- |- |- |- |- |0 |Relay resistance protocol is supported C2      |
       -------------------------------------------------------------------------
